@@ -11,11 +11,13 @@
 <meta name="theme-color" content="#0d1440">
 <link rel="icon" href="gorsel/yakamoz-simge.png">
 <link rel="preload" href="yazi/koy.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="stil.css?v=1225">
-<script type="module" src="site.js?v=1225"></script>
+<link rel="stylesheet" href="stil.css?v=1226">
+<script type="module" src="site.js?v=1226"></script>
 </head>
 <body>
-<div id="ust"><a href="#ac"><img src="gorsel/yakamoz-logo.png" width="164" height="62" alt="Başa dön"></a><span id="saat" aria-hidden="true">21:30</span><a class="indir" href="https://github.com/YigitSezenn/yakamoz/releases/download/yakamoz-3.0.0/Yakamoz-Kurulum-3.0.0.exe">İndir</a></div>
+<header id="ust"><a class="ev" href="#ac"><img src="gorsel/yakamoz-logo.png" width="164" height="62" alt="Yakamoz, başa dön"></a>
+<nav aria-label="Oyunu tanı"><a href="#oynanis">Oynanış</a><a href="#karakterler">Karakterler</a><a class="genis" href="#balik">Balık</a><a href="#birlikte">Birlikte</a><a href="#resimler">Resimler</a><a href="#kurulum">Kurulum</a></nav>
+<span id="saat" aria-hidden="true">21:30</span><a class="indir" href="https://github.com/YigitSezenn/yakamoz/releases/download/yakamoz-3.0.0/Yakamoz-Kurulum-3.0.0.exe">İndir</a></header>
 <div id="gun">
   <div class="sahne"><img src="gorsel/yakamoz.png" width="480" height="270" alt=""><canvas id="koy" aria-label="Oyundaki koyun üç boyutlu hâli: fener, köy ve deniz" role="img"></canvas></div>
 
@@ -23,33 +25,32 @@
     <h1><img src="gorsel/yakamoz-logo.png" width="164" height="62" alt="Yakamoz"></h1>
     <p>Feneri on yıldır yanmayan bir sahil köyüne taşınıyorsun. Tarlayı ot bürümüş, kedin de çoktan acıkmış.</p>
     <a class="indir" href="https://github.com/YigitSezenn/yakamoz/releases/download/yakamoz-3.0.0/Yakamoz-Kurulum-3.0.0.exe">Yakamoz'u indir</a>
-    <small>Sürüm 3.0, 155 MB. Windows 10 ve 11 için, parasız.</small>
     <small class="ipucu">Denize dokun, ışıldasın.</small>
   </div></section>
 
-  <section class="durak"><div class="pano">
+  <section class="durak" id="oynanis"><div class="pano">
     <h2>Sabah ilk iş tarla</h2>
     <p>Çantanda bir çapa, sekiz de turp tohumu var. İki güne ilk turpları sökersin, parasıyla patates alırsın, sonra bir bakmışsın mevsim bitmiş. Her mevsim on dört gün sürüyor ve her birinin ekini ayrı.</p>
-    <p>Ahırı onarınca eşek de alabiliyorsun. Köy yürüyerek uzak geliyor çünkü.</p>
+    <dl class="tuslar"><div><dt>WASD</dt><dd>yürü</dd></div><div><dt>Sol tık</dt><dd>elindekini kullan</dd></div><div><dt>F</dt><dd>konuş, topla, otur</dd></div><div><dt>E</dt><dd>çantanı aç</dd></div><div><dt>B</dt><dd>evi, bahçeyi düzenle</dd></div><div><dt>R</dt><dd>eşeğine bin</dd></div></dl>
     <div class="soz" data-kim="ozan"><canvas width="48" height="48" aria-hidden="true"></canvas><div><b class="ad">Ozan</b> <span class="is">Çoban</span><p>Keçi şapkamı yedi. Yenisini aldım, onu da beğendi.</p></div><button class="devam">Devam</button></div>
   </div></section>
 
-  <section class="durak sag"><div class="pano">
+  <section class="durak sag" id="karakterler"><div class="pano">
     <h2>Köyde herkes birbirini bilir</h2>
     <p>Dükkânlar dokuzda açılıyor, yedide kepenk iniyor. Geç kaldıysan Melek'in lokantası on bire kadar açık. Hediye götürdüklerin seni unutmaz; Bekir Usta'ya bal ver, gerisini o anlatsın.</p>
     <div class="kimler" role="group" aria-label="Kiminle konuşmak istersin?">
-      <button data-kim="hacer" aria-pressed="true"><canvas data-yuz="hacer" width="48" height="48"></canvas>Hacer</button><button data-kim="melek" aria-pressed="false"><canvas data-yuz="melek" width="48" height="48"></canvas>Melek</button><button data-kim="demir" aria-pressed="false"><canvas data-yuz="demir" width="48" height="48"></canvas>Demir</button><button data-kim="bekir" aria-pressed="false"><canvas data-yuz="bekir" width="48" height="48"></canvas>Bekir</button>
+      <button data-kim="hacer" aria-pressed="true"><canvas data-yuz="hacer" width="48" height="48"></canvas>Hacer</button><button data-kim="melek" aria-pressed="false"><canvas data-yuz="melek" width="48" height="48"></canvas>Melek</button><button data-kim="demir" aria-pressed="false"><canvas data-yuz="demir" width="48" height="48"></canvas>Demir</button><button data-kim="bekir" aria-pressed="false"><canvas data-yuz="bekir" width="48" height="48"></canvas>Bekir</button><button data-kim="riza" aria-pressed="false"><canvas data-yuz="riza" width="48" height="48"></canvas>Rıza</button><button data-kim="defne" aria-pressed="false"><canvas data-yuz="defne" width="48" height="48"></canvas>Defne</button><button data-kim="ozan" aria-pressed="false"><canvas data-yuz="ozan" width="48" height="48"></canvas>Ozan</button>
     </div>
     <div class="soz" data-kim="hacer"><canvas width="48" height="48" aria-hidden="true"></canvas><div><b class="ad">Hacer Teyze</b> <span class="is">Bakkal</span><p>Dün dükkânı kapattım, bir baktım anahtar cebimde değil kapıda. Yirmi yıldır böyle.</p></div><button class="devam">Devam</button></div>
   </div></section>
 
-  <section class="durak"><div class="pano">
+  <section class="durak" id="balik"><div class="pano">
     <h2>Akşamüstü iskeleye in</h2>
     <p>Kaptan Rıza'yla iki laf edersen sana olta veriyor. Defterde on dokuz balığın yeri boş duruyor ama hepsi her zaman çıkmıyor. Levrek akşam sekizden sonra vurmaz, bazıları da yağmur bekler.</p>
     <div class="soz" data-kim="riza"><canvas width="48" height="48" aria-hidden="true"></canvas><div><b class="ad">Kaptan Rıza</b> <span class="is">Balıkçı</span><p>Bir keresinde kolum kadar levrek tuttum. Kısa kolumdan bahsediyorum.</p></div><button class="devam">Devam</button></div>
   </div></section>
 
-  <section class="durak sag"><div class="pano">
+  <section class="durak sag" id="birlikte"><div class="pano">
     <h2>O fener nasıl yanacak?</h2>
     <p>Merceğin altında altı kandil var ve her biri başka şey istiyor. Biri baharın ürününü, öbürü madenin dibindeki taşı. Tek başına da toplarsın, zamanı bol olan için güzel uğraş.</p>
     <p>Ama bu oyun iki kişiyle başka oluyor. Çiftliği biriniz kurar, ekranda çıkan kodu ötekine söyler. Dört kişiye kadar yer var.</p>
@@ -58,7 +59,7 @@
 </div>
 
 <main>
-  <h2>Oyundan birkaç kare</h2>
+  <h2 id="resimler">Oyundan birkaç kare</h2>
   <div class="masa">
     <button class="foto f1"><img src="gorsel/kare-koy.webp" width="1350" height="761" loading="lazy" alt="Köy meydanı: çeşme, tezgâh ve Oyun Çadırı"><span class="not">Meydan. Arkadaki çadırda oyun oynayıp bilet kazanıyorsun.</span></button>
     <button class="foto f2"><img src="gorsel/yakamoz-ev.webp" width="810" height="590" loading="lazy" alt="Evin içi, kilimin üstünde oyuncu, yanında köpek ve kedi"><span class="not">Evin içi. Para biriktikçe üç kere büyütebiliyorsun.</span></button>
@@ -66,9 +67,9 @@
     <button class="foto f4"><img src="gorsel/yakamoz-oyun-odasi.webp" width="1310" height="700" loading="lazy" alt="Üst katta bilgisayarlı, bilardo masalı oyun odası"><span class="not">Üst kat oyun odası olmuş.</span></button>
   </div>
   <div class="mektup">
-    <section>
+    <section id="kurulum">
       <h2>Kurmadan önce</h2>
-      <p>İnen dosyayı aç, gerisini kendi hallediyor. Eski sürüm varsa kaldırmana gerek yok, üstüne kur; çiftliklerin olduğu gibi kalır.</p>
+      <p>Windows 10 ve 11'de çalışıyor, dosya 155 MB. İnen dosyayı aç, gerisini kendi hallediyor. Eski sürüm varsa kaldırmana gerek yok, üstüne kur; çiftliklerin olduğu gibi kalır.</p>
       <p>Windows bir ihtimal "bilgisayarınızı korudu" diye mavi bir pencere çıkaracak. Oyunun parayla alınan imzası olmadığı için yapıyor bunu. <b>Ek bilgi</b>'ye, sonra <b>Yine de çalıştır</b>'a bas.</p>
       <p>Mac'te ve telefonda çalışmıyor. Birlikte oynayacaksanız herkes buradaki sürümü kursun, en rahatı bu.</p>
       <a class="indir" href="https://github.com/YigitSezenn/yakamoz/releases/download/yakamoz-3.0.0/Yakamoz-Kurulum-3.0.0.exe">Yakamoz'u indir</a>
