@@ -1,14 +1,14 @@
 {
   "yakamoz": {
-    "surum": "3.0.1",
+    "surum": "3.1.0",
     "tarih": "2026-12-25",
-    "dosya": "Yakamoz-Kurulum-3.0.1.exe",
-    "boyut": 155489280,
+    "dosya": "Yakamoz-Kurulum-3.1.0.exe",
+    "boyut": 155491328,
     "yenilik": [
-      "Hayvanların sevgisi artık on ayrı kalple görünüyor, sıradaki kalbe ne kadar kaldığı da yazıyor.",
+      "Kedinle tüylü oltayla oynayabilirsin: fareyle gezdir, peşinden koşup üstüne atlasın. İstediğin kadar.",
+      "Hayvanların sevgisi on ayrı kalple görünüyor, sıradaki kalbe ne kadar kaldığı da yazıyor.",
       "Karnı çubuğu tok hayvanda bile boş gibi duruyordu, düzeldi.",
-      "Oyunun tamamı 3.0'da yeniden çizildi, pencereler de ahşap çerçeveli oldu.",
-      "Çiftlikler yerinde kalır. 2.9 ya da 3.0'da kalan arkadaşınla da oynayabilirsin."
+      "Çiftlikler yerinde kalır. 3.0'da kalan arkadaşınla da oynayabilirsin, yalnız o oltayı göremez."
     ]
   }
 }
