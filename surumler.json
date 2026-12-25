@@ -1,13 +1,13 @@
 {
   "yakamoz": {
-    "surum": "2.8.0",
+    "surum": "2.9.0",
     "tarih": "2026-12-25",
-    "dosya": "Yakamoz-Kurulum-2.8.0.exe",
-    "boyut": 155484160,
+    "dosya": "Yakamoz-Kurulum-2.9.0.exe",
+    "boyut": 155485184,
     "yenilik": [
-      "Karakterini Erkek ya da Kadın olarak seçiyorsun, saç ayrı seçiliyor.",
-      "Kendi adını, çiftliğin ve kedinin adını sen veriyorsun, hiçbiri hazır gelmiyor.",
-      "Eski sürümden geçenlere adı bir kez yeniden sorulur, çiftlikler ve görünüş yerinde kalır."
+      "Kedini ve öbür dostlarını günde üç kez sevebiliyorsun, her oyuncunun hakkı ayrı.",
+      "Sevince kazandığın sevgi ve kalan hakkın ekranda yazıyor.",
+      "Birlikte oynayanların hepsi 2.9'a geçmeli, çiftlikler yerinde kalır."
     ]
   }
 }
