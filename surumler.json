@@ -1,14 +1,14 @@
 {
   "yakamoz": {
-    "surum": "3.0.0",
+    "surum": "3.0.1",
     "tarih": "2026-12-25",
-    "dosya": "Yakamoz-Kurulum-3.0.0.exe",
-    "boyut": 155488768,
+    "dosya": "Yakamoz-Kurulum-3.0.1.exe",
+    "boyut": 155489280,
     "yenilik": [
-      "Oyunun tamamı yeniden çizildi: sıcak renkler, büyük yapraklı ağaçlar, daha uzun karakterler.",
-      "Pencereler ve menüler ahşap çerçeveli, kâğıt zeminli oldu.",
-      "Kayıtlı ev düzenlerinin tarihi doğru yazıyor.",
-      "Çiftlikler yerinde kalır. 2.9'da kalan arkadaşınla da oynayabilirsin."
+      "Hayvanların sevgisi artık on ayrı kalple görünüyor, sıradaki kalbe ne kadar kaldığı da yazıyor.",
+      "Karnı çubuğu tok hayvanda bile boş gibi duruyordu, düzeldi.",
+      "Oyunun tamamı 3.0'da yeniden çizildi, pencereler de ahşap çerçeveli oldu.",
+      "Çiftlikler yerinde kalır. 2.9 ya da 3.0'da kalan arkadaşınla da oynayabilirsin."
     ]
   }
 }
