@@ -1,13 +1,14 @@
 {
   "yakamoz": {
-    "surum": "2.9.0",
+    "surum": "3.0.0",
     "tarih": "2026-12-25",
-    "dosya": "Yakamoz-Kurulum-2.9.0.exe",
-    "boyut": 155485184,
+    "dosya": "Yakamoz-Kurulum-3.0.0.exe",
+    "boyut": 155488768,
     "yenilik": [
-      "Kedini ve öbür dostlarını günde üç kez sevebiliyorsun, her oyuncunun hakkı ayrı.",
-      "Sevince kazandığın sevgi ve kalan hakkın ekranda yazıyor.",
-      "Birlikte oynayanların hepsi 2.9'a geçmeli, çiftlikler yerinde kalır."
+      "Oyunun tamamı yeniden çizildi: sıcak renkler, büyük yapraklı ağaçlar, daha uzun karakterler.",
+      "Pencereler ve menüler ahşap çerçeveli, kâğıt zeminli oldu.",
+      "Kayıtlı ev düzenlerinin tarihi doğru yazıyor.",
+      "Çiftlikler yerinde kalır. 2.9'da kalan arkadaşınla da oynayabilirsin."
     ]
   }
 }
