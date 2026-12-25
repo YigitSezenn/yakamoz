@@ -1,14 +1,17 @@
 {
   "yakamoz": {
-    "surum": "3.1.0",
-    "tarih": "2026-12-25",
-    "dosya": "Yakamoz-Kurulum-3.1.0.exe",
-    "boyut": 155491328,
+    "surum": "3.2.0",
+    "tarih": "2026-12-26",
+    "dosya": "Yakamoz-Kurulum-3.2.0.exe",
+    "boyut": 155499008,
     "yenilik": [
-      "Kedinle tüylü oltayla oynayabilirsin: fareyle gezdir, peşinden koşup üstüne atlasın. İstediğin kadar.",
-      "Hayvanların sevgisi on ayrı kalple görünüyor, sıradaki kalbe ne kadar kaldığı da yazıyor.",
-      "Karnı çubuğu tok hayvanda bile boş gibi duruyordu, düzeldi.",
-      "Çiftlikler yerinde kalır. 3.0'da kalan arkadaşınla da oynayabilirsin, yalnız o oltayı göremez."
+      "Shift'e basılı tutunca koşuyorsun.",
+      "Kedin çok daha yavaş acıkıyor, günde bir öğün yetiyor.",
+      "Gece ikide zorla uyutulmuyorsun. İstediğin zaman yat, sabah altıda yeni gün başlar.",
+      "Dükkânların tabelası var. Yaklaşınca ne sattığı ve kapalı olup olmadığı yazıyor.",
+      "Harita saatin altındaki düğmeyle açılıyor, arkadaşın uzaktaysa bir ok yolunu gösteriyor.",
+      "Arkadaşına yemek ve eşyayı düğmeyle veriyorsun. Para ortak, kasadan kim harcadıysa ötekine haber gidiyor.",
+      "Bundan sonraki sürümler oyunun menüsündeki Güncelle düğmesiyle kurulacak."
     ]
   }
 }
