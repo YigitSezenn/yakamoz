@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yakamoz indir</title>
+<meta name="description" content="Sahil kasabasında 1-4 kişilik çiftlik oyunu. Son Windows sürümünü indir.">
+<meta property="og:title" content="Yakamoz">
+<meta property="og:description" content="Sahil kasabasında 1-4 kişilik çiftlik oyunu. Son sürüm burada.">
+<meta property="og:image" content="https://yigitsezenn.github.io/yakamoz/gorsel/paylas.png">
+<link rel="icon" href="gorsel/yakamoz-simge.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header>
+  <img class="manzara" src="gorsel/yakamoz.png" width="450" height="254" alt="Gece, deniz fenerinin altındaki bankta oturan iki kişi">
+  <h1><img src="gorsel/yakamoz-logo.png" width="164" height="62" alt="Yakamoz"></h1>
+  <div class="giris">
+    <p class="tanit">Sahil kasabasında çiftlik hayatı. Ekin ek, balık tut, evini kur. Tek başına ya da dört kişiye kadar.</p>
+    <a class="indir" href="{{yakamoz.adres}}">Yakamoz'u indir</a>
+    <p class="surum">Sürüm {{yakamoz.surum}}, {{yakamoz.boyut}}, {{yakamoz.tarih}}</p>
+  </div>
+</header>
+<main>
+  <div class="yazilar">
+    <section>
+      <h2>Bu sürümde</h2>
+      <ul>{{yakamoz.yenilik}}</ul>
+      <a href="https://github.com/YigitSezenn/yakamoz/releases">Bütün sürümler</a>
+    </section>
+    <section>
+      <h2>Kurulum</h2>
+      <p>İnen dosyayı aç, kurulum bitince oyun masaüstünde. Yeni sürümü eskisinin üstüne kur, çiftliklerin silinmez.</p>
+      <p>64 bit Windows 10 ya da 11 ister. Telefonda ve Mac'te çalışmaz.</p>
+    </section>
+    <section>
+      <h2>Windows "bilgisayarınızı korudu" derse</h2>
+      <p>Oyun imzalı olmadığı için bu uyarı çıkar. Dosyayı bu sayfadan indirdiysen Ek bilgi'ye, sonra Yine de çalıştır'a bas.</p>
+    </section>
+    <section>
+      <h2>Birlikte oynarken</h2>
+      <p>Herkeste aynı sürüm olmalı. Çiftliği kuran ekrandaki kodu verir, diğerleri o kodla katılır.</p>
+    </section>
+  </div>
+  <div class="kareler">
+    <img src="gorsel/yakamoz-bahce.webp" width="790" height="445" alt="Gece bahçede havai fişek ve dilek fenerleri">
+    <img src="gorsel/yakamoz-ev.webp" width="695" height="500" loading="lazy" alt="Evin içinde kedi ve köpekle oynayan karakter">
+    <img src="gorsel/yakamoz-oyun-odasi.webp" width="1050" height="455" loading="lazy" alt="Bilgisayarlar ve bilardo masası olan oyun odası">
+  </div>
+</main>
+</body>
+</html>
