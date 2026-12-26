@@ -1,15 +1,15 @@
 {
   "yakamoz": {
-    "surum": "3.3.0",
-    "tarih": "2026-12-26",
-    "dosya": "Yakamoz-Kurulum-3.3.0.exe",
-    "boyut": 155516928,
+    "surum": "3.4.0",
+    "tarih": "2026-12-27",
+    "dosya": "Yakamoz-Kurulum-3.4.0.exe",
+    "boyut": 155521536,
     "yenilik": [
-      "Ortak radyo geldi. N'ye basıp YouTube Music bağlantısı yapıştırınca şarkı ikinizde aynı anda çalıyor.",
-      "Birlikte film izleyebiliyorsunuz. Biriniz oyunun içindeki tarayıcıda açıyor, görüntüsü ve sesi ötekine de gidiyor.",
-      "Mağazada film perdesi var. Eve ya da bahçeye kurunca film onun üstünde oynuyor.",
-      "Film sürerken gezebiliyorsunuz, Esc ekranı küçültüyor.",
-      "Radyo ve film için iki tarafta da bu sürüm kurulu olmalı."
+      "Arka bahçeye sinema kuruldu. Projeksiyondan filmi açıyorsunuz, karşısındaki büyük perdede birlikte izliyorsunuz.",
+      "Herkes filmi kendi ekranında K ile büyütebiliyor.",
+      "Sonbaharda yerler sarı yaprakla doluyor. Üstüne basınca çıtırdıyor ve savruluyor. Arka bahçenin bir köşesi kış dışında hep yapraklı.",
+      "Arka bahçede hep sıcak bir çaydanlık var. Çay koyunca bardak elinizde geziyor.",
+      "Ortak radyo artık yalnız sesiyle çalıyor, video kutusu kalktı."
     ]
   }
 }
