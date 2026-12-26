@@ -1,19 +1,15 @@
 {
   "yakamoz": {
-    "surum": "3.2.1",
+    "surum": "3.3.0",
     "tarih": "2026-12-26",
-    "dosya": "Yakamoz-Kurulum-3.2.1.exe",
-    "boyut": 155504128,
+    "dosya": "Yakamoz-Kurulum-3.3.0.exe",
+    "boyut": 155516928,
     "yenilik": [
-      "Vuracağın kareyi bir çerçeve gösteriyor, uzaktaysan kırmızı oluyor. Artık yandaki taşa vurmuyorsun.",
-      "Balık tutmak kolaylaştı: ünlem çıkınca bir kez basman yetiyor.",
-      "Yeni çiftliklerde gün sekizde başlıyor ve yarım saate yakın sürüyor. Siz de daha yavaş acıkıyorsunuz.",
-      "Dağda ağaç kesebileceğin bir koruluk var. Kesilen ağaçlar birkaç günde yeniden büyüyor.",
-      "Madende indiğin en derin katı oyun hatırlıyor, ertesi gün oradan sürdürebiliyorsun.",
-      "Şemsiyeni C ile açıyorsun, yanındaki de altına sığıyor.",
-      "Sulama kabı kuyunun ya da göletin yanında F ile doluyor.",
-      "Eski yazışmalar T'ye basınca görünüyor, arkadaşın yatınca da haberin oluyor.",
-      "Tanışmadığın köylüler haritada soru işaretiyle duruyor."
+      "Ortak radyo geldi. N'ye basıp YouTube Music bağlantısı yapıştırınca şarkı ikinizde aynı anda çalıyor.",
+      "Birlikte film izleyebiliyorsunuz. Biriniz oyunun içindeki tarayıcıda açıyor, görüntüsü ve sesi ötekine de gidiyor.",
+      "Mağazada film perdesi var. Eve ya da bahçeye kurunca film onun üstünde oynuyor.",
+      "Film sürerken gezebiliyorsunuz, Esc ekranı küçültüyor.",
+      "Radyo ve film için iki tarafta da bu sürüm kurulu olmalı."
     ]
   }
 }
