@@ -1,15 +1,13 @@
 {
   "yakamoz": {
-    "surum": "3.4.0",
+    "surum": "3.4.1",
     "tarih": "2026-12-27",
-    "dosya": "Yakamoz-Kurulum-3.4.0.exe",
-    "boyut": 155521536,
+    "dosya": "Yakamoz-Kurulum-3.4.1.exe",
+    "boyut": 155522560,
     "yenilik": [
-      "Arka bahçeye sinema kuruldu. Projeksiyondan filmi açıyorsunuz, karşısındaki büyük perdede birlikte izliyorsunuz.",
-      "Herkes filmi kendi ekranında K ile büyütebiliyor.",
-      "Sonbaharda yerler sarı yaprakla doluyor. Üstüne basınca çıtırdıyor ve savruluyor. Arka bahçenin bir köşesi kış dışında hep yapraklı.",
-      "Arka bahçede hep sıcak bir çaydanlık var. Çay koyunca bardak elinizde geziyor.",
-      "Ortak radyo artık yalnız sesiyle çalıyor, video kutusu kalktı."
+      "Ortak radyoda çalan şarkının klibi evdeki televizyonda oynuyor.",
+      "Televizyondaki klibi K ile büyütebiliyorsunuz.",
+      "Evden çıkınca şarkı kesilmeden sürüyor."
     ]
   }
 }
