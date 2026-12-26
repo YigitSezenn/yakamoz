@@ -1,17 +1,19 @@
 {
   "yakamoz": {
-    "surum": "3.2.0",
+    "surum": "3.2.1",
     "tarih": "2026-12-26",
-    "dosya": "Yakamoz-Kurulum-3.2.0.exe",
-    "boyut": 155499008,
+    "dosya": "Yakamoz-Kurulum-3.2.1.exe",
+    "boyut": 155504128,
     "yenilik": [
-      "Shift'e basılı tutunca koşuyorsun.",
-      "Kedin çok daha yavaş acıkıyor, günde bir öğün yetiyor.",
-      "Gece ikide zorla uyutulmuyorsun. İstediğin zaman yat, sabah altıda yeni gün başlar.",
-      "Dükkânların tabelası var. Yaklaşınca ne sattığı ve kapalı olup olmadığı yazıyor.",
-      "Harita saatin altındaki düğmeyle açılıyor, arkadaşın uzaktaysa bir ok yolunu gösteriyor.",
-      "Arkadaşına yemek ve eşyayı düğmeyle veriyorsun. Para ortak, kasadan kim harcadıysa ötekine haber gidiyor.",
-      "Bundan sonraki sürümler oyunun menüsündeki Güncelle düğmesiyle kurulacak."
+      "Vuracağın kareyi bir çerçeve gösteriyor, uzaktaysan kırmızı oluyor. Artık yandaki taşa vurmuyorsun.",
+      "Balık tutmak kolaylaştı: ünlem çıkınca bir kez basman yetiyor.",
+      "Yeni çiftliklerde gün sekizde başlıyor ve yarım saate yakın sürüyor. Siz de daha yavaş acıkıyorsunuz.",
+      "Dağda ağaç kesebileceğin bir koruluk var. Kesilen ağaçlar birkaç günde yeniden büyüyor.",
+      "Madende indiğin en derin katı oyun hatırlıyor, ertesi gün oradan sürdürebiliyorsun.",
+      "Şemsiyeni C ile açıyorsun, yanındaki de altına sığıyor.",
+      "Sulama kabı kuyunun ya da göletin yanında F ile doluyor.",
+      "Eski yazışmalar T'ye basınca görünüyor, arkadaşın yatınca da haberin oluyor.",
+      "Tanışmadığın köylüler haritada soru işaretiyle duruyor."
     ]
   }
 }
