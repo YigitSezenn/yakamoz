@@ -1,15 +1,16 @@
 {
   "yakamoz": {
-    "surum": "3.5.0",
+    "surum": "3.6.0",
     "tarih": "2026-12-27",
-    "dosya": "Yakamoz-Kurulum-3.5.0.exe",
-    "boyut": 155550208,
+    "dosya": "Yakamoz-Kurulum-3.6.0.exe",
+    "boyut": 155556864,
     "yenilik": [
-      "Köye Luck Luck adında bir kahveci açıldı. Tezgâhın başına geçip kahveni kendin yapıyorsun, arkadaşına da ikram edebiliyorsun. Para almıyor, gece gündüz açık.",
-      "Eve yılbaşı ağacı geldi, ışıkları sırayla yanıp sönüyor.",
-      "Gardıropta beş yılbaşı kıyafeti var: Noel, geyikli kazak, elf, kardan adam ve kar taneli kazak. Çıkarınca kendi kıyafetine dönersin.",
-      "Başlangıç evi büyüdü ve baştan yerleştirildi. Televizyonun karşısına kanepe ve lambader kondu. Eşyalarının yerini değiştirdiysen evine dokunulmaz.",
-      "Evin içinde görev ve saat kutuları artık odanın üstüne binmiyor."
+      "Evde artık yatak odası, banyo ve mutfak var. Salondaki kapılardan dükkânlara girer gibi giriliyor.",
+      "Salon baştan dizildi: yemek masası solda, koltuklar sağda, televizyon karşılarında. Büyüttüğün evde salonun düzenine dokunulmaz, ilk evde eşyaların yeni yerlerine taşınır.",
+      "Vazo, lamba, radyo gibi küçük eşyalar düzenleme modunda masanın, sehpanın, dolabın üstüne konabiliyor. Masayı taşıyınca üstündekiler de gidiyor.",
+      "Yatağın arka başlığı kalktı, yatak ve dolaplar duvara yaslandı.",
+      "Mutfakta yemek yaparken salondaki sandığın içindekiler de kullanılıyor.",
+      "Birlikte oynayan herkesin 3.6'ya geçmesi gerekiyor, eski sürümlerle bağlanmıyor."
     ]
   }
 }
