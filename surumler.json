@@ -1,17 +1,12 @@
 {
   "yakamoz": {
-    "surum": "3.7.0",
-    "tarih": "2026-12-27",
-    "dosya": "Yakamoz-Kurulum-3.7.0.exe",
+    "surum": "3.7.1",
+    "tarih": "2026-12-28",
+    "dosya": "Yakamoz-Kurulum-3.7.1.exe",
     "boyut": 155564544,
     "yenilik": [
-      "Mevsimler artık bütün haritayı değiştiriyor: kışın kar tutuyor, baharda lekeler hâlinde eriyor.",
-      "Arka bahçe yenilendi: sandalyeler ateşin iki yanında karşılıklı, süsler mevsimle değişiyor.",
-      "Tam ekran film bütün oyunu kaplıyor. S bütün sayfa, P perde, K küçült.",
-      "Gardıropta kıyafetin başlığını gösterip gizleyebilirsin.",
-      "Çayı ve kahveyi R ile bitirebilirsin.",
-      "Sandalyede ters oturma hatası düzeldi.",
-      "3.6 ile birlikte oynanmaz, herkes güncellemeli."
+      "Boşluk tuşu artık fareyle aynı kareye vuruyor, ayağının altındaki kare de seçiliyor.",
+      "3.6 ve öncesiyle birlikte oynanmaz, herkes güncellemeli."
     ]
   }
 }
