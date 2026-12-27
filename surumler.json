@@ -1,13 +1,15 @@
 {
   "yakamoz": {
-    "surum": "3.4.1",
+    "surum": "3.4.2",
     "tarih": "2026-12-27",
-    "dosya": "Yakamoz-Kurulum-3.4.1.exe",
-    "boyut": 155522560,
+    "dosya": "Yakamoz-Kurulum-3.4.2.exe",
+    "boyut": 155524608,
     "yenilik": [
-      "Ortak radyoda çalan şarkının klibi evdeki televizyonda oynuyor.",
-      "Televizyondaki klibi K ile büyütebiliyorsunuz.",
-      "Evden çıkınca şarkı kesilmeden sürüyor."
+      "Bahçedeki perdede artık site değil yalnız film görünüyor, altyazısıyla birlikte.",
+      "Filmi izleyenin görüntüsü daha keskin.",
+      "Perdenin dört yanına ahşap çerçeve geldi.",
+      "Üç ya da dört kişilik çiftlikte bahçedeki sandalyeler de artıyor.",
+      "Kalabalık çiftlikte sol alttaki arkadaş kutusu artık taşmıyor."
     ]
   }
 }
