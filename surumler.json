@@ -1,16 +1,17 @@
 {
   "yakamoz": {
-    "surum": "3.6.0",
+    "surum": "3.7.0",
     "tarih": "2026-12-27",
-    "dosya": "Yakamoz-Kurulum-3.6.0.exe",
-    "boyut": 155556864,
+    "dosya": "Yakamoz-Kurulum-3.7.0.exe",
+    "boyut": 155564544,
     "yenilik": [
-      "Evde artık yatak odası, banyo ve mutfak var. Salondaki kapılardan dükkânlara girer gibi giriliyor.",
-      "Salon baştan dizildi: yemek masası solda, koltuklar sağda, televizyon karşılarında. Büyüttüğün evde salonun düzenine dokunulmaz, ilk evde eşyaların yeni yerlerine taşınır.",
-      "Vazo, lamba, radyo gibi küçük eşyalar düzenleme modunda masanın, sehpanın, dolabın üstüne konabiliyor. Masayı taşıyınca üstündekiler de gidiyor.",
-      "Yatağın arka başlığı kalktı, yatak ve dolaplar duvara yaslandı.",
-      "Mutfakta yemek yaparken salondaki sandığın içindekiler de kullanılıyor.",
-      "Birlikte oynayan herkesin 3.6'ya geçmesi gerekiyor, eski sürümlerle bağlanmıyor."
+      "Mevsimler artık bütün haritayı değiştiriyor: kışın kar tutuyor, baharda lekeler hâlinde eriyor.",
+      "Arka bahçe yenilendi: sandalyeler ateşin iki yanında karşılıklı, süsler mevsimle değişiyor.",
+      "Tam ekran film bütün oyunu kaplıyor. S bütün sayfa, P perde, K küçült.",
+      "Gardıropta kıyafetin başlığını gösterip gizleyebilirsin.",
+      "Çayı ve kahveyi R ile bitirebilirsin.",
+      "Sandalyede ters oturma hatası düzeldi.",
+      "3.6 ile birlikte oynanmaz, herkes güncellemeli."
     ]
   }
 }
