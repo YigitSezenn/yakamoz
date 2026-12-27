@@ -1,15 +1,15 @@
 {
   "yakamoz": {
-    "surum": "3.4.2",
+    "surum": "3.5.0",
     "tarih": "2026-12-27",
-    "dosya": "Yakamoz-Kurulum-3.4.2.exe",
-    "boyut": 155524608,
+    "dosya": "Yakamoz-Kurulum-3.5.0.exe",
+    "boyut": 155550208,
     "yenilik": [
-      "Bahçedeki perdede artık site değil yalnız film görünüyor, altyazısıyla birlikte.",
-      "Filmi izleyenin görüntüsü daha keskin.",
-      "Perdenin dört yanına ahşap çerçeve geldi.",
-      "Üç ya da dört kişilik çiftlikte bahçedeki sandalyeler de artıyor.",
-      "Kalabalık çiftlikte sol alttaki arkadaş kutusu artık taşmıyor."
+      "Köye Luck Luck adında bir kahveci açıldı. Tezgâhın başına geçip kahveni kendin yapıyorsun, arkadaşına da ikram edebiliyorsun. Para almıyor, gece gündüz açık.",
+      "Eve yılbaşı ağacı geldi, ışıkları sırayla yanıp sönüyor.",
+      "Gardıropta beş yılbaşı kıyafeti var: Noel, geyikli kazak, elf, kardan adam ve kar taneli kazak. Çıkarınca kendi kıyafetine dönersin.",
+      "Başlangıç evi büyüdü ve baştan yerleştirildi. Televizyonun karşısına kanepe ve lambader kondu. Eşyalarının yerini değiştirdiysen evine dokunulmaz.",
+      "Evin içinde görev ve saat kutuları artık odanın üstüne binmiyor."
     ]
   }
 }
