@@ -1,14 +1,14 @@
 {
   "yakamoz": {
-    "surum": "3.12.2",
+    "surum": "3.12.3",
     "tarih": "2026-12-28",
-    "dosya": "Yakamoz-Kurulum-3.12.2.exe",
-    "boyut": 155602944,
+    "dosya": "Yakamoz-Kurulum-3.12.3.exe",
+    "boyut": 155603968,
     "yenilik": [
-      "JustFly bürosundaki halı yerine oturdu, masadaki levha düzgün okunuyor.",
-      "Köye JustFly avukatlık bürosu açıldı: koltuğa oturun, dosyayı açın, tanığın yanlış sözünü yakalayın ve kararı verin. On dava var, 1-4 kişi birlikte çözülür.",
+      "Televizyonu aç deyince YouTube bağlantısı yapıştırıp klibi evdeki ekranda birlikte izleyebilirsiniz. Klip ekrana tam oturuyor.",
+      "Oturanlar artık gerçekten oturuyor: bacaklar bükülüyor, taburenin içine girmiyor.",
+      "Köyde JustFly avukatlık bürosu: koltuğa oturun, dosyayı açın, tanığın yanlış sözünü yakalayın ve kararı verin. On dava var, 1-4 kişi birlikte çözülür.",
       "Arka bahçede kahve tezgâhı ile bar iki uçta karşılıklı duruyor, arkalarına geçilebiliyor.",
-      "Görevler bir simgeye toplandı: basınca ya da O tuşuyla açılır, kapanır.",
       "Birlikte oynayanların hepsi 3.12'ye güncellemeli."
     ]
   }
