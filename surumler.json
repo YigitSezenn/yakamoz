@@ -1,11 +1,14 @@
 {
   "yakamoz": {
-    "surum": "3.7.1",
+    "surum": "3.8.0",
     "tarih": "2026-12-28",
-    "dosya": "Yakamoz-Kurulum-3.7.1.exe",
+    "dosya": "Yakamoz-Kurulum-3.8.0.exe",
     "boyut": 155564544,
     "yenilik": [
-      "Boşluk tuşu artık fareyle aynı kareye vuruyor, ayağının altındaki kare de seçiliyor.",
+      "Artık her iş Boşluk ile: kaz, kes, vur, ek, olta at. Baktığın yöne vurur, çapa ve sulama önce bastığın kareyi yapar.",
+      "Fare yalnız kamera için: sürükleyince çevrene bakarsın, tekerlek yakınlaştırır. Yürüyünce kamera sana döner.",
+      "Sağ tıkın yerine F kullanılır ve daha uzağa yetişir.",
+      "Eşya seçmek için 1-9 ya da Z ve X.",
       "3.6 ve öncesiyle birlikte oynanmaz, herkes güncellemeli."
     ]
   }
