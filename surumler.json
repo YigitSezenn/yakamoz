@@ -1,15 +1,15 @@
 {
   "yakamoz": {
-    "surum": "3.10.0",
+    "surum": "3.11.0",
     "tarih": "2026-12-28",
-    "dosya": "Yakamoz-Kurulum-3.10.0.exe",
-    "boyut": 155575296,
+    "dosya": "Yakamoz-Kurulum-3.11.0.exe",
+    "boyut": 155587584,
     "yenilik": [
-      "Sesli sohbet geldi: J mikrofonu açar, konuşanın adının yanında işaret yanar, herkesin sesi Ayarlar'dan ayrı ayrı kısılır.",
-      "Kedi panelini açmak artık sevme hakkı harcamıyor, hak yalnız Sev düğmesine basınca gidiyor.",
-      "Kediler ve köpekler donmuyor, eşyaların çevresinden dolaşıyor.",
-      "Çiftliğin kişi sayısı azalınca fazla sandalye ve yataklar kalkıyor.",
-      "Sesli konuşmak için herkeste 3.10 kurulu olmalı."
+      "Arka bahçeye kahve tezgâhı ve kokteyl barı kuruldu. İkisi de bedava ve hep orada.",
+      "Barda 32 tarif var: bardağını, içkini, karışımını, buzunu ve süsünü kendin seçersin. Alkolsüz tarifler de var.",
+      "Hazırladığını kendin içer ya da bahçedeki arkadaşına verirsin.",
+      "Tezgâhların arkasında kişi sayısı kadar tabure var: 2, 3 ya da 4.",
+      "Birlikte oynayan herkes bu sürümü kurmalı."
     ]
   }
 }
