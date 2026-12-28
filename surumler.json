@@ -1,14 +1,13 @@
 {
   "yakamoz": {
-    "surum": "3.8.0",
+    "surum": "3.8.1",
     "tarih": "2026-12-28",
-    "dosya": "Yakamoz-Kurulum-3.8.0.exe",
+    "dosya": "Yakamoz-Kurulum-3.8.1.exe",
     "boyut": 155564544,
     "yenilik": [
-      "Artık her iş Boşluk ile: kaz, kes, vur, ek, olta at. Baktığın yöne vurur, çapa ve sulama önce bastığın kareyi yapar.",
-      "Fare yalnız kamera için: sürükleyince çevrene bakarsın, tekerlek yakınlaştırır. Yürüyünce kamera sana döner.",
-      "Sağ tıkın yerine F kullanılır ve daha uzağa yetişir.",
-      "Eşya seçmek için 1-9 ya da Z ve X.",
+      "Çay ve kahve artık kendiliğinden bitmiyor, H'ye basınca bitiyor.",
+      "R yalnız eşek için: bardak elindeyken de binip inersin, bardak kaybolmaz.",
+      "3.8 ile gelenler: her iş Boşluk ile ve baktığın yöne, fare yalnız kamera için.",
       "3.6 ve öncesiyle birlikte oynanmaz, herkes güncellemeli."
     ]
   }
