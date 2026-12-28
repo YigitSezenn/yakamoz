@@ -74,6 +74,7 @@ const O = {hacer:["Hacer Teyze","Bakkal",["Dün dükkânı kapattım, bir baktı
   const ac = $("#ac"), res = $("#ac .zemin"), k = $("#su"), c = k.getContext("2d"), P = 4;
   let su = null, w = 0, h = 0, L = [], son = 0, don = 0, gor = true;
   const kur = () => {
+    if (!ac.clientWidth || !ac.clientHeight) return; // arka planda açılan sekmede boyut henüz sıfır
     ((w = k.width = Math.ceil(ac.clientWidth / P)), (h = k.height = Math.ceil(ac.clientHeight / P)));
     const m = document.createElement("canvas"), q = m.getContext("2d", { willReadFrequently: true });
     ((m.width = w), (m.height = h));
@@ -110,8 +111,7 @@ const O = {hacer:["Hacer Teyze","Bakkal",["Dün dükkânı kapattım, bir baktı
     serp((e.clientX - r.left) / P, (e.clientY - r.top) / P, e.type === "pointerdown" ? 90 : 14, e.type === "pointerdown" ? 17 : 7);
   };
   const hazir = () => {
-    kur();
-    addEventListener("resize", kur);
+    new ResizeObserver(kur).observe(ac);
     ac.addEventListener("pointermove", dokun);
     ac.addEventListener("pointerdown", dokun);
     new IntersectionObserver((e) => ((gor = e[0].isIntersecting), gor && L.length && !don && (don = requestAnimationFrame(ciz)))).observe(ac);
