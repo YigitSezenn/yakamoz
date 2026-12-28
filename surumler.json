@@ -1,15 +1,16 @@
 {
   "yakamoz": {
-    "surum": "3.13.0",
+    "surum": "3.13.1",
     "tarih": "2026-12-28",
-    "dosya": "Yakamoz-Kurulum-3.13.0.exe",
+    "dosya": "Yakamoz-Kurulum-3.13.1.exe",
     "boyut": 155608576,
     "yenilik": [
-      "Ön bahçeye küçük bir sera kondu. İçinde şakayık ve nergis var, F ile buket yapıp elinizde taşıyabilir, vazoya koyabilir ya da V ile arkadaşınıza verebilirsiniz.",
+      "Bahçeye küçük bir çiçek serası kondu, eski seranın hemen solunda. İçinde şakayık ve nergis var, F ile buket yapıp elinizde taşıyabilir, vazoya koyabilir ya da V ile arkadaşınıza verebilirsiniz.",
+      "Çantada her buketten bir tane durur. Verince ya da vazoya koyunca yenisini yapabilirsiniz.",
       "Konuşma tuşu K oldu: basılı tutarken konuşur, bırakınca susarsınız. Ayarlardan aç kapat düzenine çevrilebilir.",
       "Ayarlara mikrofon hassasiyeti eklendi. Sesiniz az gidiyorsa sağa çekin.",
       "Filmi büyütüp küçülten tuş artık J.",
-      "Birlikte oynuyorsanız hepiniz 3.13'e geçin, eski sürümle aynı çiftliğe girilmiyor."
+      "Birlikte oynuyorsanız hepiniz 3.13.1'e geçin, eski sürümle aynı çiftliğe girilmiyor."
     ]
   }
 }
