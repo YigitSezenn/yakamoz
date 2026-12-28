@@ -1,16 +1,15 @@
 {
   "yakamoz": {
-    "surum": "3.13.1",
-    "tarih": "2026-12-28",
-    "dosya": "Yakamoz-Kurulum-3.13.1.exe",
-    "boyut": 155608576,
+    "surum": "3.14.0",
+    "tarih": "2026-12-29",
+    "dosya": "Yakamoz-Kurulum-3.14.0.exe",
+    "boyut": 155610624,
     "yenilik": [
-      "Bahçeye küçük bir çiçek serası kondu, eski seranın hemen solunda. İçinde şakayık ve nergis var, F ile buket yapıp elinizde taşıyabilir, vazoya koyabilir ya da V ile arkadaşınıza verebilirsiniz.",
-      "Çantada her buketten bir tane durur. Verince ya da vazoya koyunca yenisini yapabilirsiniz.",
-      "Konuşma tuşu K oldu: basılı tutarken konuşur, bırakınca susarsınız. Ayarlardan aç kapat düzenine çevrilebilir.",
-      "Ayarlara mikrofon hassasiyeti eklendi. Sesiniz az gidiyorsa sağa çekin.",
-      "Filmi büyütüp küçülten tuş artık J.",
-      "Birlikte oynuyorsanız hepiniz 3.13.1'e geçin, eski sürümle aynı çiftliğe girilmiyor."
+      "Yeni bir kumsal açıldı. Çiftliğin solundaki patikadan çıkılıyor, şezlong ve şemsiyeli masa var.",
+      "Kumun üstüne oturabilirsiniz: durup F'ye basın, yürüyünce kalkarsınız. Eski sahilde de oluyor.",
+      "Kokteyl barının aynısı kumsala da kondu. Önündeki taburelere oturun, arkasına geçip kokteyl yapın.",
+      "Posta kutusuna Tümünü oku ve Tümünü al düğmeleri geldi.",
+      "Birlikte oynuyorsanız hepiniz 3.14'e geçin, eski sürümle aynı çiftliğe girilmiyor."
     ]
   }
 }
