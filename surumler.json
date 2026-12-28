@@ -1,15 +1,13 @@
 {
   "yakamoz": {
-    "surum": "3.14.1",
+    "surum": "3.14.2",
     "tarih": "2026-12-29",
-    "dosya": "Yakamoz-Kurulum-3.14.1.exe",
-    "boyut": 155611648,
+    "dosya": "Yakamoz-Kurulum-3.14.2.exe",
+    "boyut": 155612160,
     "yenilik": [
-      "Kumsaldaki kokteyl barı sahil temalı oldu: saz çatı, bambu tezgâh, hindistan cevizleri.",
-      "Yeni bir kumsal açıldı. Çiftliğin solundaki patikadan çıkılıyor, şezlong ve şemsiyeli masa var.",
-      "Kumun üstüne oturabilirsiniz: durup F'ye basın, yürüyünce kalkarsınız. Eski sahilde de oluyor.",
-      "Posta kutusuna Tümünü oku ve Tümünü al düğmeleri geldi.",
-      "Birlikte oynuyorsanız hepiniz 3.14'e geçin, daha eski sürümle aynı çiftliğe girilmiyor."
+      "Elinizdeki çayı, kahveyi ya da kokteyli arkadaşınıza verebilirsiniz: yanına gidip V'ye basın.",
+      "Kumsaldaki kokteyl barı sahil temalı: saz çatı, bambu tezgâh, hindistan cevizleri.",
+      "Birlikte oynuyorsanız hepiniz 3.14.2'ye geçin, eski sürümle aynı çiftliğe girilmiyor."
     ]
   }
 }
