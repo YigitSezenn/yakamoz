@@ -7,84 +7,110 @@
 <meta name="description" content="Feneri on yıldır yanmayan bir sahil köyüne taşındığın çiftlik oyunu. Tek başına ya da arkadaşlarınla, Windows'ta.">
 <meta property="og:title" content="Yakamoz">
 <meta property="og:description" content="Feneri on yıldır yanmayan bir sahil köyüne taşınıyorsun.">
-<meta property="og:image" content="https://yigitsezenn.github.io/yakamoz/gorsel/paylas.png">
-<meta name="theme-color" content="#0d1440">
+<meta property="og:image" content="https://yigitsezenn.github.io/yakamoz/gorsel/paylas.png?v=2">
+<meta name="theme-color" content="#081c5c">
 <link rel="icon" href="gorsel/yakamoz-simge.png">
 <link rel="preload" href="yazi/koy.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="stil.css?v=1228">
-<script type="module" src="site.js?v=1226"></script>
+<link rel="preload" href="gorsel/deniz.webp" as="image">
+<link rel="stylesheet" href="stil.css?v=1232">
+<script>document.documentElement.className="js"</script>
+<script defer src="site.js?v=1232"></script>
 </head>
 <body>
-<header id="ust"><a class="ev" href="#ac"><img src="gorsel/yakamoz-logo.png" width="164" height="62" alt="Yakamoz, başa dön"></a>
-<nav aria-label="Oyunu tanı"><a href="#oynanis">Oynanış</a><a href="#karakterler">Karakterler</a><a class="genis" href="#balik">Balık</a><a href="#birlikte">Birlikte</a><a href="#resimler">Resimler</a><a href="#kurulum">Kurulum</a></nav>
-<span id="saat" aria-hidden="true">21:30</span><a class="indir" href="{{yakamoz.adres}}">İndir</a></header>
-<div id="gun">
-  <div class="sahne"><img src="gorsel/yakamoz.png" width="480" height="270" alt=""><canvas id="koy" aria-label="Oyundaki koyun üç boyutlu hâli: fener, köy ve deniz" role="img"></canvas></div>
-
-  <section class="durak" id="ac"><div class="acilis">
-    <h1><img src="gorsel/yakamoz-logo.png" width="164" height="62" alt="Yakamoz"></h1>
-    <p>Feneri on yıldır yanmayan bir sahil köyüne taşınıyorsun. Tarlayı ot bürümüş, kedin de çoktan acıkmış.</p>
-    <a class="indir" href="{{yakamoz.adres}}">Yakamoz'u indir</a>
-    <small class="ipucu">Denize dokun, ışıldasın.</small>
-  </div></section>
-
-  <section class="durak" id="oynanis"><div class="pano">
-    <h2>Sabah ilk iş tarla</h2>
-    <p>Çantanda bir çapa, sekiz de turp tohumu var. İki güne ilk turpları sökersin, parasıyla patates alırsın, sonra bir bakmışsın mevsim bitmiş. Her mevsim on dört gün sürüyor ve her birinin ekini ayrı.</p>
-    <dl class="tuslar"><div><dt>WASD</dt><dd>yürü</dd></div><div><dt>Shift</dt><dd>koş</dd></div><div><dt>Boşluk</dt><dd>elindekini kullan</dd></div><div><dt>F</dt><dd>konuş, topla, otur</dd></div><div><dt>E</dt><dd>çantanı aç</dd></div><div><dt>B</dt><dd>evi, bahçeyi düzenle</dd></div><div><dt>R</dt><dd>eşeğine bin</dd></div><div><dt>M</dt><dd>haritayı aç</dd></div><div><dt>C</dt><dd>şemsiyeni aç</dd></div><div><dt>O</dt><dd>görevlere bak</dd></div><div><dt>N</dt><dd>ortak radyoyu aç</dd></div><div><dt>J</dt><dd>mikrofonu aç</dd></div><div><dt>K</dt><dd>filmi büyüt</dd></div></dl>
-    <div class="soz" data-kim="ozan"><canvas width="48" height="48" aria-hidden="true"></canvas><div><b class="ad">Ozan</b> <span class="is">Çoban</span><p>Keçi şapkamı yedi. Yenisini aldım, onu da beğendi.</p></div><button class="devam">Devam</button></div>
-  </div></section>
-
-  <section class="durak sag" id="karakterler"><div class="pano">
-    <h2>Köyde herkes birbirini bilir</h2>
-    <p>Dükkânlar dokuzda açılıyor, yedide kepenk iniyor. Geç kaldıysan Melek'in lokantası on bire kadar açık. Hediye götürdüklerin seni unutmaz; Bekir Usta'ya bal ver, gerisini o anlatsın.</p>
-    <p>Köyde JustFly diye bir avukatlık bürosu da var, avukatı sensin. Masaya geçip dosyayı okuyorsun, tanıkların anlattıklarında tutmayan yeri bulunca kararı veriyorsun. Şimdilik on dava var.</p>
-    <div class="kimler" role="group" aria-label="Kiminle konuşmak istersin?">
-      <button data-kim="hacer" aria-pressed="true"><canvas data-yuz="hacer" width="48" height="48"></canvas>Hacer</button><button data-kim="melek" aria-pressed="false"><canvas data-yuz="melek" width="48" height="48"></canvas>Melek</button><button data-kim="demir" aria-pressed="false"><canvas data-yuz="demir" width="48" height="48"></canvas>Demir</button><button data-kim="bekir" aria-pressed="false"><canvas data-yuz="bekir" width="48" height="48"></canvas>Bekir</button><button data-kim="riza" aria-pressed="false"><canvas data-yuz="riza" width="48" height="48"></canvas>Rıza</button><button data-kim="defne" aria-pressed="false"><canvas data-yuz="defne" width="48" height="48"></canvas>Defne</button><button data-kim="ozan" aria-pressed="false"><canvas data-yuz="ozan" width="48" height="48"></canvas>Ozan</button>
-    </div>
-    <div class="soz" data-kim="hacer"><canvas width="48" height="48" aria-hidden="true"></canvas><div><b class="ad">Hacer Teyze</b> <span class="is">Bakkal</span><p>Dün dükkânı kapattım, bir baktım anahtar cebimde değil kapıda. Yirmi yıldır böyle.</p></div><button class="devam">Devam</button></div>
-  </div></section>
-
-  <section class="durak" id="balik"><div class="pano">
-    <h2>Akşamüstü iskeleye in</h2>
-    <p>Kaptan Rıza'yla iki laf edersen sana olta veriyor. Defterde on dokuz balığın yeri boş duruyor ama hepsi her zaman çıkmıyor. Levrek akşam sekizden sonra vurmaz, bazıları da yağmur bekler.</p>
-    <div class="soz" data-kim="riza"><canvas width="48" height="48" aria-hidden="true"></canvas><div><b class="ad">Kaptan Rıza</b> <span class="is">Balıkçı</span><p>Bir keresinde kolum kadar levrek tuttum. Kısa kolumdan bahsediyorum.</p></div><button class="devam">Devam</button></div>
-  </div></section>
-
-  <section class="durak sag" id="birlikte"><div class="pano">
-    <h2>O fener nasıl yanacak?</h2>
-    <p>Merceğin altında altı kandil var ve her biri başka şey istiyor. Biri baharın ürününü, öbürü madenin dibindeki taşı. Tek başına da toplarsın, zamanı bol olan için güzel uğraş.</p>
-    <p>Birlikte oynayacaksanız çiftliği biriniz kurar, ekranda çıkan kodu ötekilere söyler. En fazla dört kişi olabiliyorsunuz. J'ye basan mikrofonunu açar, oyunun içinden konuşursunuz.</p>
-    <p>Evdeki televizyona YouTube bağlantısı yapıştırınca klip orada oynuyor, evde kim varsa aynı anda izliyor.</p>
-    <div class="soz" data-kim="defne"><canvas width="48" height="48" aria-hidden="true"></canvas><div><b class="ad">Defne</b> <span class="is">Müze sorumlusu</span><p>Gece denizde ışıldayan canlılar var. Adı yakamoz.</p></div><button class="devam">Devam</button></div>
-  </div></section>
-</div>
-
+<header id="ust">
+  <a class="ev" href="#ac"><img src="gorsel/yakamoz-logo.png" width="164" height="62" alt="Yakamoz, başa dön"></a>
+  <nav aria-label="Sayfada gez"><a href="#takvim">Takvim</a><a href="#koy">Köy</a><a href="#birlikte">Birlikte</a><a href="#tuslar">Tuşlar</a><a href="#kurulum">Kurulum</a></nav>
+  <a class="indir" href="{{yakamoz.adres}}">İndir</a>
+</header>
 <main>
-  <h2 id="resimler">Oyundan birkaç kare</h2>
-  <div class="masa">
-    <button class="foto f1"><img src="gorsel/kare-koy.webp" width="1350" height="761" loading="lazy" alt="Köy meydanı: çeşme, tezgâh ve Oyun Çadırı"><span class="not">Meydan. Arkadaki çadırda oyun oynayıp bilet kazanıyorsun.</span></button>
-    <button class="foto f2"><img src="gorsel/yakamoz-ev.webp" width="810" height="590" loading="lazy" alt="Evin içi, kilimin üstünde oyuncu, yanında köpek ve kedi"><span class="not">Evin içi. Para biriktikçe üç kere büyütebiliyorsun.</span></button>
-    <button class="foto f3"><img src="gorsel/yakamoz-bahce.webp" width="1350" height="761" loading="lazy" alt="Gece arka bahçede havai fişek, dilek fenerleri ve jakuzi"><span class="not">Arka bahçe. Karavanla jakuzi sonradan geldi.</span></button>
-    <button class="foto f4"><img src="gorsel/yakamoz-oyun-odasi.webp" width="1310" height="700" loading="lazy" alt="Üst katta bilgisayarlı, bilardo masalı oyun odası"><span class="not">Üst kat oyun odası olmuş.</span></button>
-    <button class="foto f5"><img src="gorsel/yakamoz-buro.webp" width="905" height="324" loading="lazy" alt="JustFly avukatlık bürosu: kitaplıklar, yeşil tabela ve koltukta oturan oyuncu"><span class="not">JustFly'ın içi. Dosyalar masanın üstünde.</span></button>
-    <button class="foto f6"><img src="gorsel/yakamoz-bar.webp" width="660" height="430" loading="lazy" alt="Gece arka bahçede kokteyl barı, taburede oturan oyuncu"><span class="not">Bahçedeki bar. Karşı uçta bir de kahve tezgâhı var.</span></button>
-  </div>
-  <div class="mektup">
-    <section id="kurulum">
-      <h2>Kurmadan önce</h2>
-      <p>Windows 10 ve 11'de çalışıyor, dosya {{yakamoz.boyut}}. İnen dosyayı aç, gerisini kendi hallediyor. Eski sürüm varsa kaldırmana gerek yok, üstüne kur; çiftliklerin olduğu gibi kalır.</p>
-      <p>Windows bir ihtimal "bilgisayarınızı korudu" diye mavi bir pencere çıkaracak. Oyunun parayla alınan imzası olmadığı için yapıyor bunu. <b>Ek bilgi</b>'ye, sonra <b>Yine de çalıştır</b>'a bas.</p>
-      <p>Mac'te ve telefonda çalışmıyor. Birlikte oynayacaksanız herkes buradaki sürümü kursun, en rahatı bu.</p>
+  <section id="ac">
+    <img class="zemin" src="gorsel/deniz.webp" width="2560" height="1080" alt="Gece, iskelenin ucunda denize bakan oyuncu ve kıyıda bekleyen balıkçı teknesi" fetchpriority="high">
+    <canvas id="su" aria-hidden="true"></canvas>
+    <div class="soz">
+      <h1><img src="gorsel/yakamoz-logo.png" width="164" height="62" alt="Yakamoz"></h1>
+      <p>Feneri on yıldır yanmayan bir sahil köyüne taşınıyorsun. Tarlayı ot bürümüş, kedin de çoktan acıkmış.</p>
       <a class="indir" href="{{yakamoz.adres}}">Yakamoz'u indir</a>
-    </section>
-    <section>
-      <h2>{{yakamoz.surum}} ile gelenler</h2>
-      <ul>{{yakamoz.yenilik}}</ul>
-      <p class="tarih">{{yakamoz.tarih}}. Öncekiler <a href="https://github.com/YigitSezenn/yakamoz/releases">burada</a>.</p>
-    </section>
-  </div>
+      <small>Windows 10 ve 11 için, {{yakamoz.boyut}}. Denize dokunursan ışıldıyor.</small>
+    </div>
+  </section>
+
+  <section id="takvim" aria-label="Oyunda bir yıl">
+    <div class="sabit">
+      <div class="mevsimler" aria-hidden="true"><img src="gorsel/ilkbahar.webp" width="1920" height="1080" alt=""><img src="gorsel/yaz.webp" width="1920" height="1080" alt="" loading=lazy><img src="gorsel/sonbahar.webp" width="1920" height="1080" alt="" loading=lazy><img src="gorsel/kis.webp" width="1920" height="1080" alt="" loading=lazy></div>
+      <div class="blok">
+      <article class="yaprak ilkbahar" id="ilkbahar">
+        <header><b>İlkbahar</b><i aria-hidden="true"></i></header>
+        <p class="gun"><strong>1</strong><span>Pazartesi</span></p>
+        <h3>Çantanda sekiz turp tohumu var</h3>
+        <p>İki güne ilk turpları sökersin. Parasıyla patates alırsın, sonra bir bakmışsın mevsim bitmiş. Her mevsim on dört gün sürüyor.</p>
+        <dl><div><dt>Tarlada</dt><dd>turp, patates, ıspanak</dd></div><div><dt>Evde</dt><dd>kedin acıkmış</dd></div></dl>
+      </article>
+      <article class="yaprak yaz" id="yaz">
+        <header><b>Yaz</b><i aria-hidden="true"></i></header>
+        <p class="gun"><strong>3</strong><span>Çarşamba</span></p>
+        <h3>Akşamüstü iskeleye in</h3>
+        <p>Kaptan Rıza'yla iki laf edersen sana olta veriyor. Defterde on dokuz balığın yeri boş. Levrek akşam sekizden sonra vurmaz, bazıları da yağmur bekler.</p>
+        <dl><div><dt>Tarlada</dt><dd>domates, karpuz</dd></div><div><dt>Köyde</dt><dd>gezgin satıcı meydanda</dd></div></dl>
+      </article>
+      <article class="yaprak sonbahar" id="sonbahar">
+        <header><b>Sonbahar</b><i aria-hidden="true"></i></header>
+        <p class="gun"><strong>6</strong><span>Cumartesi</span></p>
+        <h3>Bugün duruşma var</h3>
+        <p>Köydeki JustFly avukatlık bürosunda avukat sensin. Dosyayı okuyup tanıkların anlattıklarında tutmayan yeri buluyor, kararı veriyorsun. Şimdilik on dava var.</p>
+        <dl><div><dt>Tarlada</dt><dd>balkabağı, patlıcan, pancar</dd></div><div><dt>Denizde</dt><dd>palamut</dd></div></dl>
+      </article>
+      <article class="yaprak kis" id="kis">
+        <header><b>Kış</b><i aria-hidden="true"></i></header>
+        <p class="gun"><strong>7</strong><span>Pazar</span></p>
+        <h3>Kar yağınca içeri gir</h3>
+        <p>Evdeki televizyona YouTube bağlantısı yapıştırınca klip orada oynuyor, evde kim varsa aynı anda izliyor. Pazarları Melek de çıkıp yeni bir tarif öğretiyor.</p>
+        <dl><div><dt>Tarlada</dt><dd>pırasa, ıspanak</dd></div><div><dt>Denizde</dt><dd>hamsi</dd></div></dl>
+      </article>
+      <button class="kopar" type="button">Yaprağı kopar</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="koy">
+    <img class="zemin" src="gorsel/koy.webp" width="2000" height="1080" loading="lazy" alt="Akşam köy meydanı: çeşme, Oyun Çadırı, tezgâh ve dükkânlar">
+    <div class="konus">
+      <h2>Meydanda kime selam verirsin?</h2>
+      <div class="kimler" role="group" aria-label="Köylüler"><button type="button" data-kim="hacer" aria-pressed="true"><canvas data-yuz="hacer" width="48" height="48"></canvas>Hacer</button><button type="button" data-kim="melek" aria-pressed="false"><canvas data-yuz="melek" width="48" height="48"></canvas>Melek</button><button type="button" data-kim="demir" aria-pressed="false"><canvas data-yuz="demir" width="48" height="48"></canvas>Demir</button><button type="button" data-kim="bekir" aria-pressed="false"><canvas data-yuz="bekir" width="48" height="48"></canvas>Bekir</button><button type="button" data-kim="riza" aria-pressed="false"><canvas data-yuz="riza" width="48" height="48"></canvas>Rıza</button><button type="button" data-kim="defne" aria-pressed="false"><canvas data-yuz="defne" width="48" height="48"></canvas>Defne</button><button type="button" data-kim="ozan" aria-pressed="false"><canvas data-yuz="ozan" width="48" height="48"></canvas>Ozan</button></div>
+      <div class="kutu"><canvas id="yuz" width="48" height="48" aria-hidden="true"></canvas>
+        <div><h3><span id="ad">Hacer Teyze</span> <small id="is">Bakkal</small></h3><p id="laf">Dün dükkânı kapattım, bir baktım anahtar cebimde değil kapıda. Yirmi yıldır böyle.</p></div>
+        <button id="devam" type="button">Bir laf daha</button></div>
+      <p class="not">Dükkânlar dokuzda açılıyor, yedide kepenk iniyor. Geç kaldıysan Melek'in lokantası on bire kadar açık.</p>
+    </div>
+  </section>
+
+  <section id="birlikte">
+    <div class="yazi">
+      <h2>O fener nasıl yanacak?</h2>
+      <p>Merceğin altında altı kandil var ve her biri başka şey istiyor. Biri baharın ürününü, öbürü madenin dibindeki taşı. Tek başına da toplarsın, zamanı bol olan için güzel uğraş.</p>
+      <p>Birlikte oynayacaksanız çiftliği biriniz kurar, ekranda çıkan kodu ötekilere söyler. En fazla dört kişi olabiliyorsunuz. J'ye basan mikrofonunu açar, oyunun içinden konuşursunuz.</p>
+    </div>
+    <img src="gorsel/fener.webp" width="1440" height="1080" loading="lazy" alt="Gece kıyıda, sokak lambalarının arasında kırmızı beyaz fener">
+  </section>
+
+  <section id="kareler" aria-label="Oyundan kareler">
+    <button type="button" class="kare k1"><img src="gorsel/yakamoz-ev.webp" width="810" height="590" loading="lazy" alt="Evin içi, kilimin üstünde oyuncu, yanında köpek ve kedi"><span>Evin içi. Para biriktikçe üç kere büyütebiliyorsun.</span></button><button type="button" class="kare k2"><img src="gorsel/yakamoz-buro.webp" width="905" height="324" loading="lazy" alt="JustFly avukatlık bürosu: kitaplıklar, yeşil tabela ve koltukta oturan oyuncu"><span>JustFly'ın içi. Dosyalar masanın üstünde.</span></button><button type="button" class="kare k3"><img src="gorsel/yakamoz-bar.webp" width="660" height="430" loading="lazy" alt="Gece arka bahçede kokteyl barı, taburede oturan oyuncu"><span>Bahçedeki bar. Karşı uçta bir de kahve tezgâhı var.</span></button><button type="button" class="kare k4"><img src="gorsel/yakamoz-oyun-odasi.webp" width="1310" height="700" loading="lazy" alt="Üst katta bilgisayarlı, bilardo masalı oyun odası"><span>Üst kat oyun odası olmuş.</span></button>
+  </section>
+
+  <section id="arka">
+    <div class="kagit">
+      <section id="tuslar"><h2>Tuşlar</h2>
+        <dl><div><dt><kbd>WASD</kbd></dt><dd>yürü</dd></div><div><dt><kbd>Shift</kbd></dt><dd>koş</dd></div><div><dt><kbd>Boşluk</kbd></dt><dd>elindekini kullan</dd></div><div><dt><kbd>F</kbd></dt><dd>konuş, topla, otur</dd></div><div><dt><kbd>E</kbd></dt><dd>çantanı aç</dd></div><div><dt><kbd>B</kbd></dt><dd>evi, bahçeyi düzenle</dd></div><div><dt><kbd>R</kbd></dt><dd>eşeğine bin</dd></div><div><dt><kbd>M</kbd></dt><dd>haritayı aç</dd></div><div><dt><kbd>O</kbd></dt><dd>görevlere bak</dd></div><div><dt><kbd>C</kbd></dt><dd>şemsiyeni aç</dd></div><div><dt><kbd>N</kbd></dt><dd>ortak radyoyu aç</dd></div><div><dt><kbd>J</kbd></dt><dd>mikrofonu aç</dd></div><div><dt><kbd>K</kbd></dt><dd>filmi büyüt</dd></div></dl></section>
+      <section id="kurulum"><h2>Kurmadan önce</h2>
+        <p>Windows 10 ve 11'de çalışıyor, dosya {{yakamoz.boyut}}. İnen dosyayı aç, gerisini kendi hallediyor. Eski sürüm varsa kaldırmana gerek yok, üstüne kur; çiftliklerin olduğu gibi kalır.</p>
+        <p>Windows bir ihtimal "bilgisayarınızı korudu" diye mavi bir pencere çıkaracak. Oyunun parayla alınan imzası olmadığı için yapıyor bunu. <b>Ek bilgi</b>'ye, sonra <b>Yine de çalıştır</b>'a bas.</p>
+        <p>Mac'te ve telefonda çalışmıyor. Birlikte oynayacaksanız herkes buradaki sürümü kursun, en rahatı bu.</p>
+        <a class="indir" href="{{yakamoz.adres}}">Yakamoz'u indir</a></section>
+      <section id="yeni"><h2>{{yakamoz.surum}} ile gelenler</h2>
+        <ul>{{yakamoz.yenilik}}</ul>
+        <p class="tarih">{{yakamoz.tarih}}. Öncekiler <a href="https://github.com/YigitSezenn/yakamoz/releases">burada</a>.</p></section>
+    </div>
+  </section>
 </main>
-<dialog id="buyuk"><img src="data:," alt=""><p></p><button>Kapat</button></dialog>
+<dialog id="buyuk"><img src="data:," alt=""><p></p><button type="button">Kapat</button></dialog>
 </body>
 </html>
