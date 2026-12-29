@@ -1,13 +1,11 @@
 {
   "yakamoz": {
-    "surum": "3.15.5",
+    "surum": "3.15.6",
     "tarih": "2026-12-29",
-    "dosya": "Yakamoz-Kurulum-3.15.5.exe",
-    "boyut": 155668480,
+    "dosya": "Yakamoz-Kurulum-3.15.6.exe",
+    "boyut": 155670016,
     "yenilik": [
-      "At geldi: ahırı onart, Ozan'dan al, F ile bin, R ile in. Üç renk, bisikletten hızlı.",
-      "R artık yalnız eşeğe, U yalnız bisiklete bindirir. Yaratıcı modda eşek almadan da binilir.",
-      "L ile kaldırılan eşya çantanın alt sıralarına gider."
+      "Hediye paketi iyileştirmeleri."
     ]
   }
 }
