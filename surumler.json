@@ -1,21 +1,13 @@
 {
   "yakamoz": {
-    "surum": "3.15.1",
+    "surum": "3.15.2",
     "tarih": "2026-12-29",
-    "dosya": "Yakamoz-Kurulum-3.15.1.exe",
-    "boyut": 155662848,
+    "dosya": "Yakamoz-Kurulum-3.15.2.exe",
+    "boyut": 155665920,
     "yenilik": [
-      "Birlikte oynamak için herkes 3.15.1'e geçmeli; eski sürümler aynı çiftliğe giremez.",
-      "Masa oyunları: evde televizyonun önündeki halıda yere oturup, bahçede masada Koypoly ve Tabu oynayın. 4 kişiye kadar.",
-      "Arkadaşınla dans et: V ile penceresini aç, Dans et'e bas.",
-      "I tuşu seni nerede olursan ol evin kapısına ışınlar.",
-      "F artık kalabalıkta da önündeki eşyayı seçer, yanındaki arkadaş araya girmez.",
-      "Dükkânlara kapının neresinden yürürsen yürü girilir, önünde biri dururken de.",
-      "Bar taburelerinin arası ve sahil barının çevresi açıldı, görünmez engeller kalktı.",
-      "Harita ilk açılışta takılmaz, para yazısı kutusuna sığar.",
-      "Luck Luck'ta kahve içenler ve tezgâhta çalışanlar var.",
-      "Yama notları artık oyunun içinde, Ayarlar'dan okunur.",
-      "Çiftliğe katılırken bağlantı kurulamazsa oyun kendiliğinden yeniden dener."
+      "Eşyaları düzenlemeye girmeden taşı: önünde L ile çantana al, Boşluk ile koy, R ile çevir.",
+      "Kahve tezgâhlarına bütün blender meyveleri geldi: 20 yeni tarif, çilekli latte, muzlu frappe, tropik frozen.",
+      "Düzenlerken daha çok eşya dikine de çevrilebiliyor."
     ]
   }
 }
