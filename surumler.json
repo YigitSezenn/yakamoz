@@ -1,20 +1,21 @@
 {
   "yakamoz": {
-    "surum": "3.15.0",
+    "surum": "3.15.1",
     "tarih": "2026-12-29",
-    "dosya": "Yakamoz-Kurulum-3.15.0.exe",
-    "boyut": 155642880,
+    "dosya": "Yakamoz-Kurulum-3.15.1.exe",
+    "boyut": 155662848,
     "yenilik": [
-      "Normal ve yaratıcı mod: yaratıcıda para sınırsız, her eşya ve yapı serbest",
-      "Koy Bowling açıldı: bowling, dart ve oyun makineleri. Köyde basket potası ve akşamları sahne",
-      "Yaşayan kasaba: kasabalılarla sohbet et, şakalaş, dans et, ikramda bulun",
-      "Çiftliği kuran kapalıyken de arkadaşları girip birlikte oynayabilir, kuran sonra katılır",
-      "Yeni çiftlikte kopya, oyun modu ve gün süresi seçimi. Kuran silince çiftlik arkadaşlarından da kalkar",
-      "Bisiklet (U) ve tekneyle ada gezisi",
-      "Barlarda tüm meyvelerle smoothie, mutfakta buzdolabı, 35 saniyelik espresso, 50 ile 70 derece arası süt",
-      "İki kedin birbiriyle oynar, sokakta sevebileceğin yavru kediler gezer",
-      "Kahveci, bowling salonu ve sahnede müzik. Kalabalık çiftliklerde kumsala ek şezlong",
-      "Katılırken kopan bağlantı kendiliğinden yeniden denenir"
+      "Birlikte oynamak için herkes 3.15.1'e geçmeli; eski sürümler aynı çiftliğe giremez.",
+      "Masa oyunları: evde televizyonun önündeki halıda yere oturup, bahçede masada Koypoly ve Tabu oynayın. 4 kişiye kadar.",
+      "Arkadaşınla dans et: V ile penceresini aç, Dans et'e bas.",
+      "I tuşu seni nerede olursan ol evin kapısına ışınlar.",
+      "F artık kalabalıkta da önündeki eşyayı seçer, yanındaki arkadaş araya girmez.",
+      "Dükkânlara kapının neresinden yürürsen yürü girilir, önünde biri dururken de.",
+      "Bar taburelerinin arası ve sahil barının çevresi açıldı, görünmez engeller kalktı.",
+      "Harita ilk açılışta takılmaz, para yazısı kutusuna sığar.",
+      "Luck Luck'ta kahve içenler ve tezgâhta çalışanlar var.",
+      "Yama notları artık oyunun içinde, Ayarlar'dan okunur.",
+      "Çiftliğe katılırken bağlantı kurulamazsa oyun kendiliğinden yeniden dener."
     ]
   }
 }
