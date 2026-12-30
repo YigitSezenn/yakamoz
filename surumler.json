@@ -1,11 +1,17 @@
 {
   "yakamoz": {
-    "surum": "3.16.1",
+    "surum": "3.17.0",
     "tarih": "2026-12-30",
-    "dosya": "Yakamoz-Kurulum-3.16.1.exe",
-    "boyut": 155675136,
+    "dosya": "Yakamoz-Kurulum-3.17.0.exe",
+    "boyut": 155692032,
     "yenilik": [
-      "Ufak düzeltmeler."
+      "Üç mod: Hikâye, Serbest, Yaratıcı. İstediğin an ayarlardan değişir.",
+      "Köylüler hediyeni, yaptığın işi ve doğum günlerini hatırlıyor.",
+      "Fenerde yaktığın her kandil köyde bir şeyi değiştiriyor.",
+      "Fotoğraflı anı defteri: P ile fotoğraf çek, özel anlar kendiliğinden eklenir.",
+      "Arada bir köyde ya da denizde beklenmedik bir şey oluyor.",
+      "Koca balığı birlikte çekin, tekneden ağ atın.",
+      "Tuşlarını ayarlardan kendin seç, istersen oyun koluyla oyna."
     ]
   }
 }
