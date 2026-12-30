@@ -1,11 +1,16 @@
 {
   "yakamoz": {
-    "surum": "3.15.7",
-    "tarih": "2026-12-29",
-    "dosya": "Yakamoz-Kurulum-3.15.7.exe",
-    "boyut": 155670528,
+    "surum": "3.16.0",
+    "tarih": "2026-12-30",
+    "dosya": "Yakamoz-Kurulum-3.16.0.exe",
+    "boyut": 155673600,
     "yenilik": [
-      "Hediye paketi iyileştirmeleri."
+      "Fenerin sırrı: Yaktığın her kandil, bir köylünün fenerin söndüğü geceden hatırladığını açar.",
+      "Sönen Işık: Dört kandil yanınca JustFly'da on birinci dosya açılır. Feneri kim, neden söndürdü?",
+      "Fener Gecesi yenilendi. Altı kandili yaktıysan fenerin kapısından yeniden izleyebilirsin.",
+      "Yakamoz Gecesi: Her mevsimin 9. günü akşam sekizden sonra deniz parlar. Kıyıda suya dön, F ile taş at.",
+      "Yalnız o gece çıkan yeni bir balık var.",
+      "Birlikte oynuyorsanız hepiniz 3.16'ya geçin, eski sürümle aynı çiftliğe girilmiyor."
     ]
   }
 }
