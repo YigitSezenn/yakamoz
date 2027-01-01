@@ -1,15 +1,15 @@
 {
   "yakamoz": {
-    "surum": "3.18.1",
+    "surum": "3.18.2",
     "tarih": "2027-01-02",
-    "dosya": "Nergis-Kurulum-3.18.1.exe",
-    "boyut": 155759616,
+    "dosya": "Nergis-Kurulum-3.18.2.exe",
+    "boyut": 155760128,
     "yenilik": [
-      "Oyunun adı artık Nergis. Çiftliklerin ve kodların aynı, değişen yalnız ad ve logo.",
-      "Evin her odasında ışığı F ile yakıp söndürebilirsin. Karanlıkta ay ışığı pencereden içeri düşer.",
-      "Buzdolabının kapağı açılıyor, ışığı yüzüne vuruyor. Yanındaki de görüyor.",
-      "Yağmurdan, kardan ya da çamurdan eve girince ayak izin kalıyor. Şemsiye izi azaltır, paspas ayağını kurutur.",
-      "Duvar saati oyunun saatini gösteriyor, yağmurda camdan damla süzülüyor, ıslanan kedi ve köpek silkeleniyor."
+      "Dolap, kitaplık, televizyon gibi eşyalar yeniden dört yöne çevrilebiliyor. Önceden çevirdiklerin eski hâlinde görünüyor.",
+      "Oyunun adı Nergis. Çiftliklerin ve kodların aynı.",
+      "Evin her odasında ışığı F ile yakıp söndürebilirsin.",
+      "Buzdolabının kapağı açılıyor, ışığı yüzüne vuruyor.",
+      "Yağmurdan, kardan ya da çamurdan eve girince ayak izin kalıyor."
     ]
   }
 }
