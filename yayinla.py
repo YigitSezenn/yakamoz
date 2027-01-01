@@ -7,7 +7,7 @@ import datetime, hashlib, html, json, os, pathlib, re, subprocess, sys
 
 KOK = pathlib.Path(__file__).resolve().parent
 DEPO = "YigitSezenn/yakamoz"
-AD = {"yakamoz": "Yakamoz"}
+AD = {"yakamoz": "Daffodil"}
 AY = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
 
 
