@@ -1,15 +1,15 @@
 {
   "yakamoz": {
-    "surum": "3.18.2",
+    "surum": "3.19.0",
     "tarih": "2027-01-02",
-    "dosya": "Nergis-Kurulum-3.18.2.exe",
-    "boyut": 155760128,
+    "dosya": "Nergis-Kurulum-3.19.0.exe",
+    "boyut": 155764736,
     "yenilik": [
-      "Dolap, kitaplık, televizyon gibi eşyalar yeniden dört yöne çevrilebiliyor. Önceden çevirdiklerin eski hâlinde görünüyor.",
-      "Oyunun adı Nergis. Çiftliklerin ve kodların aynı.",
-      "Evin her odasında ışığı F ile yakıp söndürebilirsin.",
-      "Buzdolabının kapağı açılıyor, ışığı yüzüne vuruyor.",
-      "Yağmurdan, kardan ya da çamurdan eve girince ayak izin kalıyor."
+      "Banyodaki küvette F ile duş al. Perde kapanır, buhar çıkar, ayna buğulanır, çamurlu ayaklar temizlenir.",
+      "Lavaboda F ile elini yüzünü yıka.",
+      "Şömine gerçek bir ateş gibi yanıyor. Odun at, alev gürleşsin; sabaha köze döner. İstersen söndür.",
+      "Gür ateşin yanında oturunca enerjin dolar, ıslak ayakların çabuk kurur, közünde yemek pişer. Kedi de yanına kıvrılabilir.",
+      "Evde ateş yanarken bacadan duman tüter."
     ]
   }
 }
