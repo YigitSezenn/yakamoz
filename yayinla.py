@@ -1,13 +1,15 @@
 """Yeni sürüm çıkarır: dosyayı GitHub'a yükler, indirme sayfasını günceller.
 
-  py yayinla.py yakamoz 2.7.0 "C:/yol/Yakamoz-Kurulum-2.7.0.exe" "İlk yenilik." "İkinci yenilik."
+  py yayinla.py yakamoz 3.18.1 "C:/yol/Nergis-Kurulum-3.18.1.exe" "İlk yenilik." "İkinci yenilik."
+                              yanında aynı dosyanın Yakamoz-Kurulum- adlı kopyası da durmalı;
+                              3.18.0 ve öncesi güncellemeyi o adla arar
   py yayinla.py sayfa        yalnız index.html'i yeniden üretir
 """
 import datetime, hashlib, html, json, os, pathlib, re, subprocess, sys
 
 KOK = pathlib.Path(__file__).resolve().parent
 DEPO = "YigitSezenn/yakamoz"
-AD = {"yakamoz": "Daffodil"}
+AD = {"yakamoz": "Nergis"}
 AY = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
 
 
@@ -51,15 +53,22 @@ def main():
         sys.exit("Dosya adında yalnız harf, rakam, nokta ve tire olsun; GitHub diğerlerini değiştirir.")
     if dosya.stat().st_size >= 2**31:
         sys.exit("Dosya 2 GB'tan büyük, GitHub kabul etmez.")
+    if dosya.name != f"Nergis-Kurulum-{surum}.exe":
+        sys.exit(f"Dosyanın adı Nergis-Kurulum-{surum}.exe olmalı.")
+    eski = dosya.with_name(f"Yakamoz-Kurulum-{surum}.exe")
+    def ozeti(d):
+        with d.open("rb") as f:
+            return "sha256:" + hashlib.file_digest(f, "sha256").hexdigest()
+    ozet = ozeti(dosya)
+    if not eski.exists() or ozeti(eski) != ozet:
+        sys.exit(f"{eski.name} yok ya da {dosya.name} ile aynı değil.")
     calistir("git", "pull", "--ff-only")
-    with dosya.open("rb") as f:
-        ozet = "sha256:" + hashlib.file_digest(f, "sha256").hexdigest()
     etiket = f"{ad}-{surum}"
     print("Yükleniyor:", dosya.name, boyut(dosya.stat().st_size), flush=True)
-    calistir("gh", "release", "create", etiket, str(dosya), "-R", DEPO, "--title", f"{AD[ad]} {surum}",
+    calistir("gh", "release", "create", etiket, str(dosya), str(eski), "-R", DEPO, "--title", f"{AD[ad]} {surum}",
              "--notes", "\n".join("- " + y for y in yenilik))
-    uzak = json.loads(calistir("gh", "release", "view", etiket, "-R", DEPO, "--json", "assets"))["assets"][0]
-    if uzak["digest"] != ozet:
+    uzak = json.loads(calistir("gh", "release", "view", etiket, "-R", DEPO, "--json", "assets"))["assets"]
+    if {u["name"]: u["digest"] for u in uzak} != {dosya.name: ozet, eski.name: ozet}:
         sys.exit("Yüklenen dosya buradakiyle aynı değil. Sayfa değiştirilmedi.")
     veri[ad] = {"surum": surum, "tarih": datetime.date.today().isoformat(), "dosya": dosya.name,
                 "boyut": dosya.stat().st_size, "yenilik": yenilik}
