@@ -1,14 +1,15 @@
 {
   "yakamoz": {
-    "surum": "3.17.1",
-    "tarih": "2026-12-30",
-    "dosya": "Yakamoz-Kurulum-3.17.1.exe",
-    "boyut": 155695104,
+    "surum": "3.18.0",
+    "tarih": "2027-01-02",
+    "dosya": "Yakamoz-Kurulum-3.18.0.exe",
+    "boyut": 155755008,
     "yenilik": [
-      "İpuçları tek tek ve yeri gelince çıkıyor, ekranı kaplamıyor.",
-      "Haritada adlar üst üste binmiyor. Bir bölgeye tıklayınca büyüyor.",
-      "Ayarlar sekmelere ayrıldı, yazı boyu seçeneği geldi.",
-      "Marangozda biten işler altta duruyor, alış düğmeleri toplam fiyatı gösteriyor."
+      "Oyunun adı artık Daffodil. Çiftliklerin ve kodların aynı, değişen yalnız ad ve logo.",
+      "Evin her odasında ışığı F ile yakıp söndürebilirsin. Karanlıkta ay ışığı pencereden içeri düşer.",
+      "Buzdolabının kapağı açılıyor, ışığı yüzüne vuruyor. Yanındaki de görüyor.",
+      "Yağmurdan, kardan ya da çamurdan eve girince ayak izin kalıyor. Şemsiye izi azaltır, paspas ayağını kurutur.",
+      "Duvar saati oyunun saatini gösteriyor, yağmurda camdan damla süzülüyor, ıslanan kedi ve köpek silkeleniyor."
     ]
   }
 }
