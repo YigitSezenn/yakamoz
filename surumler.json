@@ -1,14 +1,15 @@
 {
   "yakamoz": {
-    "surum": "3.27.0",
+    "surum": "3.28.0",
     "tarih": "2027-01-02",
-    "dosya": "Nergis-Kurulum-3.27.0.exe",
-    "boyut": 155806208,
+    "dosya": "Nergis-Kurulum-3.28.0.exe",
+    "boyut": 155822080,
     "yenilik": [
-      "Oyunu birden kapanan arkadaşın çiftliğe daha çabuk döner",
-      "İlk bağlantı yolu yanıt vermezse oyun başka bir yoldan da dener",
-      "Yeni kurduğun çiftliğin kodu, oyun birden kapansa da değişmez",
-      "Ayarlar'ın Ses bölümüne Bağlantı kaydını kopyala düğmesi eklendi"
+      "Madende dört ayrı bölge var: Eski Ocak, Su Basan Mağara, Kor Damarı ve kristallerle dolu 30. kat",
+      "Yeni yaratıklar saldırmadan önce titrer, kenara çekilirsen vuramazlar",
+      "10. ve 20. katta büyük yaratıklar bekliyor, ilk yenişte evine koyacağın bir ödül verirler",
+      "Katlarda sandık, vagon ve eski madencinin notları çıkar",
+      "30. katta kristaller F ile çalınır"
     ]
   }
 }
