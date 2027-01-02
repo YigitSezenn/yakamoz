@@ -1,14 +1,13 @@
 {
   "yakamoz": {
-    "surum": "3.29.0",
+    "surum": "3.30.0",
     "tarih": "2027-01-02",
-    "dosya": "Nergis-Kurulum-3.29.0.exe",
-    "boyut": 155840512,
+    "dosya": "Nergis-Kurulum-3.30.0.exe",
+    "boyut": 155864576,
     "yenilik": [
-      "Seyir Tepesi: dağda tepeye çıkıp banktan kuzey ışıklarını izleyin",
-      "Fener Balkonu: geceleri fenerin ışığını sen çevir",
-      "Dağ ve sahil yeniden çizildi: karlı doruklar, şelale, batık tekne",
-      "Sisli sabahlarda göle geyikler iner"
+      "Denize kıyıya vuran dalgalar geldi, iskele yeniden çizildi ve gece fenerlerle aydınlanıyor",
+      "Sahildekiler sen oynamazken de voleybol oynuyor",
+      "Fener Balkonu'nun manzarası, adası ve deresi yenilendi"
     ]
   }
 }
