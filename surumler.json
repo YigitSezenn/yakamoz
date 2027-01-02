@@ -1,16 +1,14 @@
 {
   "yakamoz": {
-    "surum": "3.21.0",
+    "surum": "3.22.0",
     "tarih": "2027-01-02",
-    "dosya": "Nergis-Kurulum-3.21.0.exe",
-    "boyut": 155777536,
+    "dosya": "Nergis-Kurulum-3.22.0.exe",
+    "boyut": 155780096,
     "yenilik": [
-      "Salon yeniden düzenlendi. Eşyaların hepsi duruyor, B ile istediğin gibi değiştirirsin.",
-      "Işık düğmesi duvarda. Önüne geç, F'ye bas.",
-      "Güneş pencereden girer, akşam lambalar sıcak yanar.",
-      "Masada tabak ve fincan, askıda ıslak mont gibi izler kalır, biraz sonra toplanır.",
-      "Anı defterindeki fotoğrafları duvara asabilirsin.",
-      "Duvar saati, buzdolabı ve camdaki yağmur duyulur. Ateşin önünde ellerini ısıtırsın, kedi güneşte uyur."
+      "Evin önüne çit, kendi açılan bahçe kapısı, nergis ve lavanta, bank ve fener geldi.",
+      "Arka bahçede ateşten kahve tezgâhına, bara ve gölete taş yol var.",
+      "Gölette iskele: ucundan olta atarsın, bankına iki kişi oturulur.",
+      "Eski çiftliklerde ekili yerlere ve koyduğun eşyalara dokunulmadı."
     ]
   }
 }
