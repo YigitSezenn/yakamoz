@@ -1,15 +1,14 @@
 {
   "yakamoz": {
-    "surum": "3.28.0",
+    "surum": "3.29.0",
     "tarih": "2027-01-02",
-    "dosya": "Nergis-Kurulum-3.28.0.exe",
-    "boyut": 155822080,
+    "dosya": "Nergis-Kurulum-3.29.0.exe",
+    "boyut": 155840512,
     "yenilik": [
-      "Madende dört ayrı bölge var: Eski Ocak, Su Basan Mağara, Kor Damarı ve kristallerle dolu 30. kat",
-      "Yeni yaratıklar saldırmadan önce titrer, kenara çekilirsen vuramazlar",
-      "10. ve 20. katta büyük yaratıklar bekliyor, ilk yenişte evine koyacağın bir ödül verirler",
-      "Katlarda sandık, vagon ve eski madencinin notları çıkar",
-      "30. katta kristaller F ile çalınır"
+      "Seyir Tepesi: dağda tepeye çıkıp banktan kuzey ışıklarını izleyin",
+      "Fener Balkonu: geceleri fenerin ışığını sen çevir",
+      "Dağ ve sahil yeniden çizildi: karlı doruklar, şelale, batık tekne",
+      "Sisli sabahlarda göle geyikler iner"
     ]
   }
 }
