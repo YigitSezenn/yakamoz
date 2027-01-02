@@ -50,8 +50,9 @@ jobs:
             const j = async s => { const r = (await c('Runtime.evaluate', { expression: s, awaitPromise: true, returnByValue: true })).result; if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description?.slice(0, 300)); return r.result.value; };
             await c('Runtime.enable'); await c('Runtime.evaluate', { expression: 'window.requestAnimationFrame=f=>setTimeout(()=>f(performance.now()),50);0' });
             for (let i = 0; i < 60 && !await j('!!window.T_').catch(() => 0); i++) await bek(300);
-            x = { p, j, bas: async q => { for (let i = 0; i < 40; i++) { if (await j(`(()=>{const e=[...document.querySelectorAll('[data-a="${q}"]')].filter(e=>e.offsetParent).pop();e&&e.click();return !!e})()`)) return bek(400); await bek(250); } throw new Error('düğme yok: ' + q); } };
+            x = { p, j, bas: async q => { for (let i = 0; i < 40; i++) { if (await j(`(()=>{const e=[...document.querySelectorAll('[data-a="${q}"]')].filter(e=>e.offsetParent).pop();e&&e.click();return !!e})()`)) return bek(400); await bek(250); } throw new Error('düğme yok: ' + q + ' | ekranda: ' + await j("T_.ekran+' '+document.body.innerText.replace(/\\s+/g,' ').slice(0,200)")); } };
             await j('T_.serbest=1;T_.cizim.ACILIS.bitti=true;T_.G.silYok=1;0');
+            await bek(600); await j(`[...document.querySelectorAll('button,[data-a]')].find(e=>e.offsetParent&&e.textContent.trim()==='Geri')?.click();0`); await bek(400); // açılışta yama notları çıkabilir
             if (yeni) { await x.bas('kimsec,1'); await j(`document.querySelector('#yad').value='Uzak';0`); await x.bas('benkaydet'); }
           }
           const oldur = async () => { try { execFileSync('taskkill', ['/PID', String(x.p.pid), '/T', '/F'], { stdio: 'ignore' }); } catch { } };
@@ -78,7 +79,7 @@ jobs:
               await kayit();
             } else if (DENEY === 'katil') for (const y of YOL.split(',')) { await yol(y); for (let n = 1; n <= N; n++) { const r = await gir(); say(y + ' ' + n, r); if (r.r !== 'ok') await kayit(); else await cik(); await bek(2500); } }
             else if (DENEY === 'dusme') {
-              await yol(YOL); say('ilk giriş', await gir()); await bek(70000); // tarayıcı deposu yeni karakteri diske bir dakikaya kadar geç yazar
+              await yol(YOL); say('ilk giriş', await gir()); await bek(+(process.env.KISA || 10000));
               for (const b of G.bekle.split(',').map(Number)) for (let n = 1; n <= N; n++) { await oldur(); const t = Date.now(); await bek(Math.max(300, b * 1000 - 3000)); await ac(0); await yol(YOL); const ara = ((Date.now() - t) / 1000).toFixed(1), r = await gir(); say(`${b} sn sonra ${n} (gerçek ara ${ara})`, r); if (r.r !== 'ok') { await kayit(); await bek(20000); say('sonradan', await gir()); } await bek(6000); }
             } else if (DENEY === 'kal') {
               await yol(YOL); say('giriş', await gir()); const t = Date.now(); let kop = 0, eski = 0, ms = [];
