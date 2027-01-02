@@ -78,7 +78,7 @@ jobs:
               await kayit();
             } else if (DENEY === 'katil') for (const y of YOL.split(',')) { await yol(y); for (let n = 1; n <= N; n++) { const r = await gir(); say(y + ' ' + n, r); if (r.r !== 'ok') await kayit(); else await cik(); await bek(2500); } }
             else if (DENEY === 'dusme') {
-              await yol(YOL); say('ilk giriş', await gir()); await bek(8000);
+              await yol(YOL); say('ilk giriş', await gir()); await bek(70000); // tarayıcı deposu yeni karakteri diske bir dakikaya kadar geç yazar
               for (const b of G.bekle.split(',').map(Number)) for (let n = 1; n <= N; n++) { await oldur(); const t = Date.now(); await bek(Math.max(300, b * 1000 - 3000)); await ac(0); await yol(YOL); const ara = ((Date.now() - t) / 1000).toFixed(1), r = await gir(); say(`${b} sn sonra ${n} (gerçek ara ${ara})`, r); if (r.r !== 'ok') { await kayit(); await bek(20000); say('sonradan', await gir()); } await bek(6000); }
             } else if (DENEY === 'kal') {
               await yol(YOL); say('giriş', await gir()); const t = Date.now(); let kop = 0, eski = 0, ms = [];
