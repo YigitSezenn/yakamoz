@@ -1,13 +1,12 @@
 {
   "yakamoz": {
-    "surum": "3.20.1",
+    "surum": "3.20.2",
     "tarih": "2027-01-02",
-    "dosya": "Nergis-Kurulum-3.20.1.exe",
-    "boyut": 155769856,
+    "dosya": "Nergis-Kurulum-3.20.2.exe",
+    "boyut": 155769344,
     "yenilik": [
-      "Köyde sahnenin ve müzik çalan dükkânların yanında oyun yarım saniye duruyordu. Artık durmuyor.",
-      "Müzik çalarken ve hava kararırken takılma kalmadı. Komşu yere geçerken de daha az bekliyorsun.",
-      "Birlikte film açınca arkadaşın ekranı boş kalıyordu. Artık ikiniz de görüyorsunuz. Çiftliği açanın bu sürümde olması yeter."
+      "Oyundaki yazıları baştan okuduk, anlaşılmayanları düzelttik.",
+      "Bağlantı koptuğunda ne olduğu ve ne yapman gerektiği kısa ve açık yazıyor."
     ]
   }
 }
