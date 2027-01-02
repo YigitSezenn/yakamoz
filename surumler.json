@@ -1,15 +1,13 @@
 {
   "yakamoz": {
-    "surum": "3.20.0",
+    "surum": "3.20.1",
     "tarih": "2027-01-02",
-    "dosya": "Nergis-Kurulum-3.20.0.exe",
-    "boyut": 155768320,
+    "dosya": "Nergis-Kurulum-3.20.1.exe",
+    "boyut": 155769856,
     "yenilik": [
-      "Arkadaşına katılırken hangi adımda olduğunu ve geçen süreyi görürsün, istersen vazgeçersin.",
-      "Katılamazsan nedeni açıkça yazar, kodu yeniden yazmadan bir daha denersin.",
-      "Çiftliği açan, çiftliğin hazır olduğunu ve birinin bağlandığını görür.",
-      "Bağlantı koparsa kaçıncı denemede olduğu ve geçen süre yazar, kaydın güvendedir.",
-      "Evdeki kitaplık, ağaç, televizyon, ayna ve klozet yerlerine ortalandı. Senin taşıdıkların olduğu gibi durur."
+      "Köyde sahnenin ve müzik çalan dükkânların yanında oyun yarım saniye duruyordu. Artık durmuyor.",
+      "Müzik çalarken ve hava kararırken takılma kalmadı. Komşu yere geçerken de daha az bekliyorsun.",
+      "Birlikte film açınca arkadaşın ekranı boş kalıyordu. Artık ikiniz de görüyorsunuz. Çiftliği açanın bu sürümde olması yeter."
     ]
   }
 }
