@@ -1,15 +1,15 @@
 {
   "yakamoz": {
-    "surum": "3.19.0",
+    "surum": "3.20.0",
     "tarih": "2027-01-02",
-    "dosya": "Nergis-Kurulum-3.19.0.exe",
-    "boyut": 155764736,
+    "dosya": "Nergis-Kurulum-3.20.0.exe",
+    "boyut": 155768320,
     "yenilik": [
-      "Banyodaki küvette F ile duş al. Perde kapanır, buhar çıkar, ayna buğulanır, çamurlu ayaklar temizlenir.",
-      "Lavaboda F ile elini yüzünü yıka.",
-      "Şömine gerçek bir ateş gibi yanıyor. Odun at, alev gürleşsin; sabaha köze döner. İstersen söndür.",
-      "Gür ateşin yanında oturunca enerjin dolar, ıslak ayakların çabuk kurur, közünde yemek pişer. Kedi de yanına kıvrılabilir.",
-      "Evde ateş yanarken bacadan duman tüter."
+      "Arkadaşına katılırken hangi adımda olduğunu ve geçen süreyi görürsün, istersen vazgeçersin.",
+      "Katılamazsan nedeni açıkça yazar, kodu yeniden yazmadan bir daha denersin.",
+      "Çiftliği açan, çiftliğin hazır olduğunu ve birinin bağlandığını görür.",
+      "Bağlantı koparsa kaçıncı denemede olduğu ve geçen süre yazar, kaydın güvendedir.",
+      "Evdeki kitaplık, ağaç, televizyon, ayna ve klozet yerlerine ortalandı. Senin taşıdıkların olduğu gibi durur."
     ]
   }
 }
