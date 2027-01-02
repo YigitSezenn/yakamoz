@@ -1,15 +1,14 @@
 {
   "yakamoz": {
-    "surum": "3.25.0",
+    "surum": "3.26.0",
     "tarih": "2027-01-02",
-    "dosya": "Nergis-Kurulum-3.25.0.exe",
-    "boyut": 155803136,
+    "dosya": "Nergis-Kurulum-3.26.0.exe",
+    "boyut": 155805184,
     "yenilik": [
-      "Yemek ocakta birkaç saniyede pişiyor, tek beklemeyle birden çok yemek yapabilirsin",
-      "Arkadaşın ocaktayken F ile yardım et, yemek iki kat hızlı pişsin",
-      "Kitaplıktan anı defterini, şişe mektuplarını ve fenerin sırlarını okuyabilirsin",
-      "Akvaryumda son tuttuğun balıklar yüzüyor, F ile yem ver",
-      "Çamaşır makinesi, sifon, şifonyer ve porselen vitrini F ile çalışıyor"
+      "Hayvanın yanında F sıradaki işi yapıyor: süt sağma, yün kırkma, saman verme, sevme",
+      "L ile hayvanın bilgilerine bakıp adını değiştirebilirsin",
+      "Sevdiğin hayvan karşılık veriyor, birkaç adım peşinden geliyor",
+      "Hayvanlar akşam kapıya yürüyor, gece içeride uyuyor"
     ]
   }
 }
