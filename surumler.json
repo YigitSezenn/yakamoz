@@ -1,13 +1,18 @@
 {
   "yakamoz": {
-    "surum": "3.30.0",
+    "surum": "3.31.0",
     "tarih": "2027-01-02",
-    "dosya": "Nergis-Kurulum-3.30.0.exe",
-    "boyut": 155864576,
+    "dosya": "Nergis-Kurulum-3.31.0.exe",
+    "boyut": 155879936,
     "yenilik": [
-      "Denize kıyıya vuran dalgalar geldi, iskele yeniden çizildi ve gece fenerlerle aydınlanıyor",
-      "Sahildekiler sen oynamazken de voleybol oynuyor",
-      "Fener Balkonu'nun manzarası, adası ve deresi yenilendi"
+      "Bisiklet durakları: evin önünde, köyde, sahilde, kumsalda ve dağda. F ile bin",
+      "Hızlı menü: Tab'a bas ya da sağ alttaki renkli düğmeye tıkla",
+      "Konuşma seçenekleri kişinin yanında açılır, ekran kararmaz",
+      "Yeni göstergeler: can, tokluk ve enerji sağ altta ince çubuk oldu",
+      "Fener Altı'nda içeceğini barmenden al, arkadaşına da ısmarla",
+      "Köylüler sandalyeye gerçekten oturur, dolu yere kimse oturmaz",
+      "E menüsü beş başlığa indi",
+      "İlk gün adımları yeni oyuncuya tek tek hedef verir"
     ]
   }
 }
