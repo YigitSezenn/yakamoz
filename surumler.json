@@ -1,14 +1,14 @@
 {
   "yakamoz": {
-    "surum": "3.22.0",
+    "surum": "3.23.0",
     "tarih": "2027-01-02",
-    "dosya": "Nergis-Kurulum-3.22.0.exe",
-    "boyut": 155780096,
+    "dosya": "Nergis-Kurulum-3.23.0.exe",
+    "boyut": 155788800,
     "yenilik": [
-      "Evin önüne çit, kendi açılan bahçe kapısı, nergis ve lavanta, bank ve fener geldi.",
-      "Arka bahçede ateşten kahve tezgâhına, bara ve gölete taş yol var.",
-      "Gölette iskele: ucundan olta atarsın, bankına iki kişi oturulur.",
-      "Eski çiftliklerde ekili yerlere ve koyduğun eşyalara dokunulmadı."
+      "Televizyonda beş kanal: Koy Haber, Melek ile Mutfakta, Yıldız Falı, çizgi film ve YouTube videoları.",
+      "Koltuğa oturunca kumanda eline gelir. Kanalı biriniz değiştirince herkesin ekranı değişir.",
+      "Radyonun şarkıları televizyona karışmaz, televizyon açıkken radyo kısılır.",
+      "Akşam ekranın ışığı odaya vurur."
     ]
   }
 }
