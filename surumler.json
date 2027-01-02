@@ -1,14 +1,16 @@
 {
   "yakamoz": {
-    "surum": "3.23.0",
+    "surum": "3.24.0",
     "tarih": "2027-01-02",
-    "dosya": "Nergis-Kurulum-3.23.0.exe",
-    "boyut": 155788800,
+    "dosya": "Nergis-Kurulum-3.24.0.exe",
+    "boyut": 155799552,
     "yenilik": [
-      "Televizyonda beş kanal: Koy Haber, Melek ile Mutfakta, Yıldız Falı, çizgi film ve YouTube videoları.",
-      "Koltuğa oturunca kumanda eline gelir. Kanalı biriniz değiştirince herkesin ekranı değişir.",
-      "Radyonun şarkıları televizyona karışmaz, televizyon açıkken radyo kısılır.",
-      "Akşam ekranın ışığı odaya vurur."
+      "Fener Altı açıldı: köyde şömineli, tavlalı, dartlı eski usul bir bar",
+      "Kaptan Rıza akşam sekizden sonra barda deniz hikâyeleri anlatıyor",
+      "Yeni içecekler: nane limon, şıra, demirhindi şerbeti, kışın salep",
+      "Köy meydanına taş halka, banklar, çiçekler ve ışık dizileri geldi",
+      "Sahnenin önüne banklar kondu, çalgıcılar akşam çıkıyor",
+      "Bowling, basketbol, sahne ve oyun çadırının kendi tabelası var"
     ]
   }
 }
