@@ -1,12 +1,16 @@
 {
   "yakamoz": {
-    "surum": "3.20.2",
+    "surum": "3.21.0",
     "tarih": "2027-01-02",
-    "dosya": "Nergis-Kurulum-3.20.2.exe",
-    "boyut": 155769344,
+    "dosya": "Nergis-Kurulum-3.21.0.exe",
+    "boyut": 155777536,
     "yenilik": [
-      "Oyundaki yazıları baştan okuduk, anlaşılmayanları düzelttik.",
-      "Bağlantı koptuğunda ne olduğu ve ne yapman gerektiği kısa ve açık yazıyor."
+      "Salon yeniden düzenlendi. Eşyaların hepsi duruyor, B ile istediğin gibi değiştirirsin.",
+      "Işık düğmesi duvarda. Önüne geç, F'ye bas.",
+      "Güneş pencereden girer, akşam lambalar sıcak yanar.",
+      "Masada tabak ve fincan, askıda ıslak mont gibi izler kalır, biraz sonra toplanır.",
+      "Anı defterindeki fotoğrafları duvara asabilirsin.",
+      "Duvar saati, buzdolabı ve camdaki yağmur duyulur. Ateşin önünde ellerini ısıtırsın, kedi güneşte uyur."
     ]
   }
 }
