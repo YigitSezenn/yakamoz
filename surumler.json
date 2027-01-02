@@ -1,16 +1,15 @@
 {
   "yakamoz": {
-    "surum": "3.24.0",
+    "surum": "3.25.0",
     "tarih": "2027-01-02",
-    "dosya": "Nergis-Kurulum-3.24.0.exe",
-    "boyut": 155799552,
+    "dosya": "Nergis-Kurulum-3.25.0.exe",
+    "boyut": 155803136,
     "yenilik": [
-      "Fener Altı açıldı: köyde şömineli, tavlalı, dartlı eski usul bir bar",
-      "Kaptan Rıza akşam sekizden sonra barda deniz hikâyeleri anlatıyor",
-      "Yeni içecekler: nane limon, şıra, demirhindi şerbeti, kışın salep",
-      "Köy meydanına taş halka, banklar, çiçekler ve ışık dizileri geldi",
-      "Sahnenin önüne banklar kondu, çalgıcılar akşam çıkıyor",
-      "Bowling, basketbol, sahne ve oyun çadırının kendi tabelası var"
+      "Yemek ocakta birkaç saniyede pişiyor, tek beklemeyle birden çok yemek yapabilirsin",
+      "Arkadaşın ocaktayken F ile yardım et, yemek iki kat hızlı pişsin",
+      "Kitaplıktan anı defterini, şişe mektuplarını ve fenerin sırlarını okuyabilirsin",
+      "Akvaryumda son tuttuğun balıklar yüzüyor, F ile yem ver",
+      "Çamaşır makinesi, sifon, şifonyer ve porselen vitrini F ile çalışıyor"
     ]
   }
 }
