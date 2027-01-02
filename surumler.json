@@ -1,14 +1,14 @@
 {
   "yakamoz": {
-    "surum": "3.26.0",
+    "surum": "3.27.0",
     "tarih": "2027-01-02",
-    "dosya": "Nergis-Kurulum-3.26.0.exe",
-    "boyut": 155805184,
+    "dosya": "Nergis-Kurulum-3.27.0.exe",
+    "boyut": 155806208,
     "yenilik": [
-      "Hayvanın yanında F sıradaki işi yapıyor: süt sağma, yün kırkma, saman verme, sevme",
-      "L ile hayvanın bilgilerine bakıp adını değiştirebilirsin",
-      "Sevdiğin hayvan karşılık veriyor, birkaç adım peşinden geliyor",
-      "Hayvanlar akşam kapıya yürüyor, gece içeride uyuyor"
+      "Oyunu birden kapanan arkadaşın çiftliğe daha çabuk döner",
+      "İlk bağlantı yolu yanıt vermezse oyun başka bir yoldan da dener",
+      "Yeni kurduğun çiftliğin kodu, oyun birden kapansa da değişmez",
+      "Ayarlar'ın Ses bölümüne Bağlantı kaydını kopyala düğmesi eklendi"
     ]
   }
 }
