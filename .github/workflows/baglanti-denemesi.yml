@@ -1,0 +1,91 @@
+# Nergis'in iki ayrı bilgisayar arasında bağlanmasını dener. Yalnız elle başlatılır.
+name: Bağlantı denemesi
+on:
+  workflow_dispatch:
+    inputs:
+      kod: { description: Deneme çiftliğinin kodu, required: true }
+      deney: { description: Ne denensin, type: choice, options: [katil, dusme, kal, kur], default: katil }
+      yol: { description: "normal, epic, yedek (virgülle birden çok)", default: "epic,yedek" }
+      bekle: { description: Dönmeden önce beklenen saniyeler, default: "2,10" }
+      dakika: { description: Çiftlik kaç dakika açık kalsın, default: "8" }
+permissions:
+  contents: read
+jobs:
+  dene:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - name: Oyunu indir ve kur
+        shell: pwsh
+        run: |
+          $y = Invoke-RestMethod https://api.github.com/repos/YigitSezenn/yakamoz/releases/latest
+          $d = $y.assets | Where-Object name -like 'Nergis-Kurulum-*.exe'
+          $f = "$env:RUNNER_TEMP\kur.exe"
+          Invoke-WebRequest $d.browser_download_url -OutFile $f
+          if ("sha256:" + (Get-FileHash $f).Hash.ToLower() -ne $d.digest) { throw 'Dosyanın özeti tutmuyor.' }
+          Write-Output $y.tag_name
+          Start-Process $f -ArgumentList '/S', "/DENEME=$env:RUNNER_TEMP\nergis" -Wait
+          for ($i = 0; $i -lt 120 -and -not (Get-ChildItem "$env:RUNNER_TEMP\nergis\masaustu" -Filter *.lnk -ErrorAction SilentlyContinue); $i++) { Start-Sleep 1 }
+          Start-Sleep 5
+          $o = Get-ChildItem "$env:RUNNER_TEMP\nergis" -Recurse -Filter NergisKoyu.exe | Select-Object -First 1
+          if (-not $o) { throw 'Kurulum olmadı.' }
+          "OYUN=$($o.FullName)" >> $env:GITHUB_ENV
+          "VERI=$env:RUNNER_TEMP\veri" >> $env:GITHUB_ENV
+      - name: Dene
+        shell: bash
+        run: |
+          cat > "$RUNNER_TEMP/uzak.js" <<'SON'
+          const { spawn, execFileSync } = require('child_process'), fs = require('fs');
+          const G = JSON.parse(fs.readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8')).inputs, bek = ms => new Promise(r => setTimeout(r, ms));
+          const KOD = String(G.kod || '').toUpperCase().replace(/[^A-Z0-9]/g, ''), DENEY = G.deney, YOL = G.yol, EXE = process.env.OYUN, VERI = process.env.VERI, N = 5;
+          const yaz = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a.map(x => String(x).split(KOD).join('***')));
+          let x;
+          async function ac(yeni) {
+            const p = spawn(EXE, ['--remote-debugging-port=9333', '--disable-gpu', '--disable-backgrounding-occluded-windows', '--disable-renderer-backgrounding'], { env: { ...process.env, NERGIS_TEST: '1', NERGIS_DATA: VERI }, stdio: 'ignore' });
+            let u; for (let i = 0; i < 200 && !u; i++) { await bek(300); try { u = (await (await fetch('http://127.0.0.1:9333/json')).json()).find(q => q.type === 'page')?.webSocketDebuggerUrl; } catch { } }
+            if (!u) throw new Error('oyun açılmadı');
+            const w = new WebSocket(u), B = {}; await new Promise(r => w.onopen = r); let n = 0;
+            w.onmessage = e => { const m = JSON.parse(e.data); m.id && B[m.id]?.(m); };
+            const c = (method, params = {}) => new Promise(r => { B[++n] = r; w.send(JSON.stringify({ id: n, method, params })); });
+            const j = async s => { const r = (await c('Runtime.evaluate', { expression: s, awaitPromise: true, returnByValue: true })).result; if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description?.slice(0, 300)); return r.result.value; };
+            await c('Runtime.enable'); await c('Runtime.evaluate', { expression: 'window.requestAnimationFrame=f=>setTimeout(()=>f(performance.now()),50);0' });
+            for (let i = 0; i < 60 && !await j('!!window.T_').catch(() => 0); i++) await bek(300);
+            x = { p, j, bas: async q => { for (let i = 0; i < 40; i++) { if (await j(`(()=>{const e=[...document.querySelectorAll('[data-a="${q}"]')].filter(e=>e.offsetParent).pop();e&&e.click();return !!e})()`)) return bek(400); await bek(250); } throw new Error('düğme yok: ' + q); } };
+            await j('T_.serbest=1;T_.cizim.ACILIS.bitti=true;T_.G.silYok=1;0');
+            if (yeni) { await x.bas('kimsec,1'); await j(`document.querySelector('#yad').value='Uzak';0`); await x.bas('benkaydet'); }
+          }
+          const oldur = async () => { try { execFileSync('taskkill', ['/PID', String(x.p.pid), '/T', '/F'], { stdio: 'ignore' }); } catch { } };
+          const yol = y => x.j(`T_.G.epicYok=${y === 'yedek' ? 1 : 0};T_.G.server='${y === 'epic' ? 'http://127.0.0.1:9' : ''}';0`);
+          const hat = async () => { const s = await x.j('T_.G.ag()'); return (/Epic/.test(s) ? 'epic' : /yedek/.test(s) ? 'yedek' : '?') + (/aktar/.test(s) ? ' aktarıcı' : /doğrudan/.test(s) ? ' doğrudan' : ''); };
+          async function gir() {
+            const kutu = await x.j(`!!document.querySelector('#kd:not([disabled])')`);
+            if (!kutu) await x.bas('katilac');
+            await x.j(`document.querySelector('#kd').value='${KOD}';0`); const t = Date.now(); await x.bas('katil'); let r;
+            while (Date.now() - t < 100000) { r = await x.j(`T_.ekran==='oyun'&&T_.G.konuk?'ok':(document.querySelector('.kath')?.dataset.n||'')`); if (r) break; await bek(100); }
+            await bek(1500); return { r: r || 'takıldı', sn: ((Date.now() - t - 1500) / 1000).toFixed(1), yol: r === 'ok' ? await hat() : '-' };
+          }
+          const kayit = async () => { const k = await x.j(`window.T_&&T_.BAGK?T_.BAGK.slice(-14).join('\\n'):''`).catch(() => ''); k && yaz('kayıt\n' + k); };
+          const cik = async () => { await x.j(`T_.pn('ayar');0`); await bek(300); await x.bas('menu'); await bek(1500); };
+          (async () => {
+            let gecen = 0, top = 0; const say = (ad, r) => { top++; r.r === 'ok' && gecen++; yaz('DENEME', ad, r.r, r.sn + ' sn', r.yol); };
+            await ac(1);
+            if (DENEY === 'kur') {
+              await x.j(`{const D='ABCDEFGHJKLMNPRSTUVYZ23456789',K='${KOD}',g=crypto.getRandomValues.bind(crypto);crypto.getRandomValues=a=>a instanceof Uint8Array&&a.length===6?(a.set([...K].map(c=>D.indexOf(c))),a):g(a)}0`);
+              await x.bas('yeni'); await x.j(`document.querySelector('#cad').value='Deneme';document.querySelector('#kad').value='Tekir';0`); await x.bas('kacsec,2'); await x.bas('yenibasla');
+              for (let i = 0; i < 100 && !await x.j('!!T_.G.kod'); i++) await bek(400); await x.j('T_.G.sahne&&(T_.G.sahne.gec=1);0');
+              yaz('çiftlik açık', await x.j(`T_.G.kod==='${KOD}'`)); const t = Date.now(); let son = '';
+              while (Date.now() - t < +G.dakika * 6e4) { const s = await x.j('Object.keys(T_.G.kisi).length+" kişi "') + await hat(); s !== son && yaz(son = s); await bek(500); }
+              await kayit();
+            } else if (DENEY === 'katil') for (const y of YOL.split(',')) { await yol(y); for (let n = 1; n <= N; n++) { const r = await gir(); say(y + ' ' + n, r); if (r.r !== 'ok') await kayit(); else await cik(); await bek(2500); } }
+            else if (DENEY === 'dusme') {
+              await yol(YOL); say('ilk giriş', await gir()); await bek(8000);
+              for (const b of G.bekle.split(',').map(Number)) for (let n = 1; n <= N; n++) { await oldur(); const t = Date.now(); await bek(Math.max(300, b * 1000 - 3000)); await ac(0); await yol(YOL); const ara = ((Date.now() - t) / 1000).toFixed(1), r = await gir(); say(`${b} sn sonra ${n} (gerçek ara ${ara})`, r); if (r.r !== 'ok') { await kayit(); await bek(20000); say('sonradan', await gir()); } await bek(6000); }
+            } else if (DENEY === 'kal') {
+              await yol(YOL); say('giriş', await gir()); const t = Date.now(); let kop = 0, eski = 0, ms = [];
+              while (Date.now() - t < 6e5) { const k = await x.j(`!T_.G.konuk||T_.ekran!=='oyun'||!!document.querySelector('#kop.ac')`); k && !eski && (kop++, yaz('KOPTU', ((Date.now() - t) / 1000).toFixed(0) + '. sn')); eski = k; const m = /(\d+) ms/.exec(await x.j('T_.G.ag()')); m && ms.push(+m[1]); await bek(1000); }
+              ms.sort((a, b) => a - b); yaz('10 dakika: kopma', kop, 'gecikme orta', ms[ms.length >> 1], 'en çok', ms.at(-1), await hat());
+            }
+            yaz('SONUÇ', DENEY, YOL, gecen + '/' + top); await oldur(); process.exit(0);
+          })().catch(async e => { yaz('HATA', e.message); x && await oldur(); process.exit(1); });
+          SON
+          node "$RUNNER_TEMP/uzak.js"
